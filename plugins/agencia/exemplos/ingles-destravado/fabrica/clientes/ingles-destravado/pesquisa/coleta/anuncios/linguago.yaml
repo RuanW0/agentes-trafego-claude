@@ -1,0 +1,103 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: linguago
+anuncios:
+- id: '999100000000051'
+  plataforma: meta
+  fonte: chrome
+  concorrente: linguago
+  pagina_nome: LinguaGo
+  pagina_id: '999000000000106'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000051
+  data_inicio: '2026-01-07'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 300
+  variacoes: 9
+  posicionamentos:
+  - facebook
+  - instagram
+  - audience_network
+  formato: video
+  duracao_s: 15
+  texto_principal: 5 minutos por dia e você fala inglês. Baixe grátis.
+  titulo: LinguaGo
+  descricao: ''
+  cta: Instalar agora
+  url_destino: https://linguago.example
+  angulo: desejo
+  gancho: 5 minutos por dia e você fala inglês
+  oferta: download grátis
+  prova: nenhuma
+  persona: iniciante
+  observacoes: tipo_gancho=numero;
+  coletado_em: '2026-11-03'
+- id: '999100000000052'
+  plataforma: meta
+  fonte: chrome
+  concorrente: linguago
+  pagina_nome: LinguaGo
+  pagina_id: '999000000000106'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000052
+  data_inicio: '2026-07-14'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 112
+  variacoes: 5
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 12
+  texto_principal: A IA que corrige a sua pronúncia em tempo real.
+  titulo: Pronúncia com IA
+  descricao: ''
+  cta: Instalar agora
+  url_destino: https://linguago.example/pronuncia
+  angulo: mecanismo
+  gancho: A IA que corrige a sua pronúncia em tempo real
+  oferta: ''
+  prova: demonstracao
+  persona: adulto com vergonha do sotaque
+  observacoes: tipo_gancho=demonstracao;
+  coletado_em: '2026-11-03'
+- id: '999100000000053'
+  plataforma: meta
+  fonte: chrome
+  concorrente: linguago
+  pagina_nome: LinguaGo
+  pagina_id: '999000000000106'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000053
+  data_inicio: '2026-10-25'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 9
+  variacoes: 1
+  posicionamentos:
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: Plano anual com 60% de desconto.
+  titulo: LinguaGo Premium
+  descricao: ''
+  cta: Assinar
+  url_destino: https://linguago.example/premium
+  angulo: oferta
+  gancho: Plano anual com 60% de desconto
+  oferta: 60% de desconto no plano anual
+  prova: nenhuma
+  persona: quem já usa o app
+  observacoes: tipo_gancho=afirmacao_forte; teste recente
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000106
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

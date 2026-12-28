@@ -1,0 +1,74 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: aula-ja-professores
+anuncios:
+- id: '999100000000061'
+  plataforma: meta
+  fonte: chrome
+  concorrente: aula-ja-professores
+  pagina_nome: Aula Já Professores
+  pagina_id: '999000000000107'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000061
+  data_inicio: '2026-07-31'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 95
+  variacoes: 3
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: Professor particular de inglês a partir de R$ 60. Escolha o seu.
+  titulo: Professor particular de inglês
+  descricao: ''
+  cta: Cadastre-se
+  url_destino: https://aulaja.example/ingles
+  angulo: oferta
+  gancho: Professor particular de inglês a partir de R$ 60
+  oferta: aula a partir de R$ 60
+  prova: nenhuma
+  persona: adulto que quer aula individual
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+- id: '999100000000062'
+  plataforma: meta
+  fonte: chrome
+  concorrente: aula-ja-professores
+  pagina_nome: Aula Já Professores
+  pagina_id: '999000000000107'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000062
+  data_inicio: '2026-10-09'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 25
+  variacoes: 1
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 25
+  texto_principal: Aula no seu horário, com o professor que você escolhe.
+  titulo: Aula no seu horário
+  descricao: ''
+  cta: Cadastre-se
+  url_destino: https://aulaja.example/ingles
+  angulo: objecao
+  gancho: Aula no seu horário
+  oferta: ''
+  prova: nenhuma
+  persona: adulto sem horário fixo
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000107
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

@@ -1,0 +1,61 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: linguago
+dados:
+  nome: LinguaGo
+  tipo: indireto
+  site: https://linguago.example
+  instagram: '@linguago.app'
+  pagina_meta_id: '999000000000106'
+  oferta_principal: Aplicativo de idiomas por assinatura, lições curtas com IA
+  preco: 29.90
+  pagamento: assinatura mensal | plano anual
+  garantia: 7 dias grátis
+  bonus: []
+  mecanismo: '"Lições de 5 minutos com inteligência artificial"'
+  provas:
+  - milhões de downloads (dado da loja de aplicativos)
+  funil: pagina
+  anuncia_meta: sim
+  anuncios_ativos: 118
+  anuncio_mais_antigo_dias: 300
+  fontes:
+  - https://linguago.example
+  - https://lojadeapps.example/linguago
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000106
+  confianca: media
+citacoes:
+- texto: O app é viciante, mas depois de 200 dias de ofensiva eu ainda não consigo pedir um café em inglês.
+  fonte: outro
+  url: https://lojadeapps.example/linguago/avaliacoes
+  data: '2026-10-11'
+  contexto: avaliação na loja de aplicativos
+- texto: Ótimo pra vocabulário, péssimo pra conversa.
+  fonte: outro
+  url: https://lojadeapps.example/linguago/avaliacoes
+  data: '2026-09-01'
+  contexto: avaliação na loja de aplicativos
+suspeitos: []
+fontes_consultadas:
+- url: https://linguago.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://lojadeapps.example/linguago
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000106
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://instagram.example/linguago.app
+  ferramenta: chrome
+  resultado: pede_login
+  data: '2026-11-03'
+pendencias: []

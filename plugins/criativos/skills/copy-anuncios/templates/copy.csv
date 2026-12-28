@@ -1,0 +1,6 @@
+id,conceito,oferta,modelo_de,texto_principal,titulo,descricao,cta,headline_pagina,url_destino,chars_texto_principal,chars_titulo,chars_descricao,veredito,motivo_veredito,texto_substituto
+c01-v1,c01,curso,<id do anúncio validado em pesquisa/anuncios.csv ou estrategia:a01>,"<gancho na primeira linha>
+
+<dor, virada e prova em 2 a 4 linhas curtas>
+
+<oferta como no brief>. Toque em saiba mais.",<título que espelha a página>,<descrição curta>,LEARN_MORE,<headline da página>,https://<pagina-de-destino>/,,,,pendente,,

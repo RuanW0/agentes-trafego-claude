@@ -1,0 +1,13 @@
+{
+  "name": "criativos",
+  "displayName": "Fábrica: criativos",
+  "version": "0.3.0",
+  "description": "Análise dos anúncios coletados, conceitos de criativo para teste, roteiros de vídeo, copy de anúncio, conversa de WhatsApp, revisão de política da Meta, do CDC e de nichos regulados no Brasil lista de produção e montagem grátis das imagens, com a estrutura do anúncio do concorrente que está há mais tempo no ar. Geração paga no Higgsfield com cotação, hash e teto. Precisa do plugin negocio.",
+  "author": {
+    "name": "RuanW0"
+  },
+  "repository": "https://github.com/RuanW0/agentes-trafego-claude",
+  "license": "LicenseRef-Uso-Gratuito-Sem-Revenda",
+  "keywords": ["trafego-pago", "criativos", "roteiros", "copy", "politica-de-anuncios"],
+  "dependencies": ["negocio"]
+}

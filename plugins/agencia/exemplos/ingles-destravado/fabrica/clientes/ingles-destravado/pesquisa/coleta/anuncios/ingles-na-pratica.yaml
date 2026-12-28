@@ -1,0 +1,101 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: ingles-na-pratica
+anuncios:
+- id: '999100000000021'
+  plataforma: meta
+  fonte: chrome
+  concorrente: ingles-na-pratica
+  pagina_nome: Inglês na Prática Online
+  pagina_id: '999000000000103'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000021
+  data_inicio: '2026-09-29'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 35
+  variacoes: 2
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: 15 minutos por dia. É só isso que você precisa para falar inglês no dia a dia.
+  titulo: Inglês em 15 minutos por dia
+  descricao: R$ 297 em 10x
+  cta: Comprar agora
+  url_destino: https://inglesnapratica.example
+  angulo: objecao
+  gancho: 15 minutos por dia
+  oferta: R$ 297 em 10x
+  prova: nenhuma
+  persona: adulto sem tempo
+  observacoes: tipo_gancho=numero;
+  coletado_em: '2026-11-03'
+- id: '999100000000022'
+  plataforma: meta
+  fonte: chrome
+  concorrente: ingles-na-pratica
+  pagina_nome: Inglês na Prática Online
+  pagina_id: '999000000000103'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000022
+  data_inicio: '2026-10-12'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 22
+  variacoes: 1
+  posicionamentos:
+  - instagram
+  formato: video
+  duracao_s: 15
+  texto_principal: 'Mãe, pai: aprenda inglês no tempo que sobra.'
+  titulo: Inglês para quem tem filhos
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://inglesnapratica.example
+  angulo: identidade
+  gancho: 'Mãe, pai: aprenda inglês no tempo que sobra'
+  oferta: ''
+  prova: nenhuma
+  persona: mãe e pai sem tempo
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+- id: '999100000000023'
+  plataforma: meta
+  fonte: chrome
+  concorrente: ingles-na-pratica
+  pagina_nome: Inglês na Prática Online
+  pagina_id: '999000000000103'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000023
+  data_inicio: '2026-10-27'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 7
+  variacoes: 1
+  posicionamentos:
+  - facebook
+  formato: imagem
+  duracao_s: null
+  texto_principal: Baixe grátis a apostila de inglês para viagem.
+  titulo: Apostila grátis
+  descricao: ''
+  cta: Baixar
+  url_destino: https://inglesnapratica.example/apostila
+  angulo: oferta
+  gancho: Baixe grátis a apostila de inglês para viagem
+  oferta: apostila grátis
+  prova: nenhuma
+  persona: quem vai viajar
+  observacoes: tipo_gancho=afirmacao_forte; teste recente
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000103
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

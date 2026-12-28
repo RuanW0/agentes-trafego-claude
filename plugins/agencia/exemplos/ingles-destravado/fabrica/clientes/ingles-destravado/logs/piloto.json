@@ -1,0 +1,602 @@
+{
+  "versao": 1,
+  "gerado_por": "trafego-meta:piloto",
+  "caso_ficticio": true,
+  "cliente": "ingles-destravado",
+  "iniciado_em": "2026-11-03T09:00:00-03:00",
+  "atualizado_em": "2026-11-03T11:40:01-03:00",
+  "retomado_em": "2026-11-03T09:00:00-03:00",
+  "status": "plano_pronto",
+  "etapa_atual": null,
+  "ficha_sha256": "71f23ace4f1b475101f06050753d3fc03d157c614010894ce9ab2f2e989f5656",
+  "tipo_negocio": "infoproduto",
+  "plano_hash": "b12f2684bc1158da1fbbf05f0dd7dd66838096649ad2fa6cac0ff3450812c3de",
+  "etapas": [
+    {
+      "ordem": 1,
+      "id": "diagnostico",
+      "skill": "negocio:diagnostico",
+      "agentes": [
+        "negocio:estrategista"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "negocio/ficha.yaml",
+          "sha256": "71f23ace4f1b475101f06050753d3fc03d157c614010894ce9ab2f2e989f5656"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "negocio/diagnostico.md",
+          "sha256": "ec21a68151f3c0adee417563404aac827816825351790b8bf8eef5ef370d2c26"
+        },
+        {
+          "arquivo": "config/teto.json",
+          "sha256": "75aa7a5e82aacea93012b519f98c2a34dbc7526b576c19b2bfb185b8e29d8acf"
+        }
+      ],
+      "iniciada_em": "2026-11-03T09:00:05-03:00",
+      "concluida_em": "2026-11-03T09:12:40-03:00",
+      "resumo": "No Gerenciador, a meta é custo por venda até R$ 168,10 (R$ 191,35 com imposto). Teto de R$ 263,55 por dia confirmado.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 2,
+      "id": "perfil",
+      "skill": "trafego-meta:piloto",
+      "agentes": [],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        }
+      ],
+      "iniciada_em": "2026-11-03T09:12:45-03:00",
+      "concluida_em": "2026-11-03T09:12:46-03:00",
+      "resumo": "Perfil de venda direta de produto digital: 3 conceitos, vídeo e imagem em 9x16 e 4x5.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 3,
+      "id": "pesquisa-mercado",
+      "skill": "negocio:pesquisa-mercado",
+      "agentes": [
+        "negocio:pesquisador-mercado",
+        "negocio:estrategista"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "pesquisa/mercado.md",
+          "sha256": "4f3f84850b1c0b715e7b0d977d0b9157af1d0606c90b35def7e2c6429c252382"
+        },
+        {
+          "arquivo": "pesquisa/concorrentes.csv",
+          "sha256": "8ac550a2ab1e4b74fc69e278886fbd1d15c68f3057e622230e243c07a1618cac"
+        },
+        {
+          "arquivo": "pesquisa/voz-do-cliente.md",
+          "sha256": "608dfa61868c802ab41ceaeeefded62871b483d1ebc7b97e3f04130f0df3c956"
+        },
+        {
+          "arquivo": "negocio/estrategia.md",
+          "sha256": "997b5a69370bebb6f1c6c2ee8b5e6feee1639aa4c5d785e02ac8b33816eb0ed7"
+        }
+      ],
+      "iniciada_em": "2026-11-03T09:13:00-03:00",
+      "concluida_em": "2026-11-03T09:52:00-03:00",
+      "resumo": "8 concorrentes e 36 citações de clientes de 7 tipos de fonte. Primeiro ângulo: \"você entende, mas trava\".",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 4,
+      "id": "anuncios-concorrentes",
+      "skill": "negocio:anuncios-concorrentes",
+      "agentes": [
+        "negocio:pesquisador-mercado"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "pesquisa/concorrentes.csv",
+          "sha256": "8ac550a2ab1e4b74fc69e278886fbd1d15c68f3057e622230e243c07a1618cac"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "pesquisa/anuncios.csv",
+          "sha256": "cab87783b5f1fee902037049d39b952249ba9457982b419cf0445af9c61f1f48"
+        },
+        {
+          "arquivo": "pesquisa/anuncios.md",
+          "sha256": "20d5310249cb0cc158c602d53dbb469a3078ccdb98bc075b0821a10fa50eb2d2"
+        }
+      ],
+      "iniciada_em": "2026-11-03T09:53:00-03:00",
+      "concluida_em": "2026-11-03T10:15:00-03:00",
+      "resumo": "23 anúncios ativos de 7 concorrentes. O mais longevo está no ar há 300 dias.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 5,
+      "id": "analise-criativos",
+      "skill": "criativos:analise-criativos",
+      "agentes": [
+        "criativos:diretor-criativo"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "pesquisa/anuncios.csv",
+          "sha256": "cab87783b5f1fee902037049d39b952249ba9457982b419cf0445af9c61f1f48"
+        },
+        {
+          "arquivo": "pesquisa/concorrentes.csv",
+          "sha256": "8ac550a2ab1e4b74fc69e278886fbd1d15c68f3057e622230e243c07a1618cac"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/analise.md",
+          "sha256": "32c5d6b4ef07eb04090e36dec3bb8f3bc29b0b10637c533958dd13356124d8b7"
+        }
+      ],
+      "iniciada_em": "2026-11-03T10:16:00-03:00",
+      "concluida_em": "2026-11-03T10:25:00-03:00",
+      "resumo": "4 lacunas; a maior: ninguém mostra a trava acontecendo.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 6,
+      "id": "conceitos",
+      "skill": "criativos:conceitos",
+      "agentes": [
+        "criativos:diretor-criativo"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "criativos/analise.md",
+          "sha256": "32c5d6b4ef07eb04090e36dec3bb8f3bc29b0b10637c533958dd13356124d8b7"
+        },
+        {
+          "arquivo": "negocio/estrategia.md",
+          "sha256": "997b5a69370bebb6f1c6c2ee8b5e6feee1639aa4c5d785e02ac8b33816eb0ed7"
+        },
+        {
+          "arquivo": "pesquisa/mercado.md",
+          "sha256": "4f3f84850b1c0b715e7b0d977d0b9157af1d0606c90b35def7e2c6429c252382"
+        },
+        {
+          "arquivo": "pesquisa/voz-do-cliente.md",
+          "sha256": "608dfa61868c802ab41ceaeeefded62871b483d1ebc7b97e3f04130f0df3c956"
+        },
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/conceitos.md",
+          "sha256": "5dfac9b28de742dd22b0614cff76126a6e8e05777216113a829d3d25c2cc3672"
+        }
+      ],
+      "iniciada_em": "2026-11-03T10:26:00-03:00",
+      "concluida_em": "2026-11-03T10:40:00-03:00",
+      "resumo": "5 conceitos, 3 no primeiro teste, de 3 ângulos diferentes.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 7,
+      "id": "copy-anuncios",
+      "skill": "criativos:copy-anuncios",
+      "agentes": [
+        "criativos:copywriter"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "criativos/conceitos.md",
+          "sha256": "5dfac9b28de742dd22b0614cff76126a6e8e05777216113a829d3d25c2cc3672"
+        },
+        {
+          "arquivo": "pesquisa/voz-do-cliente.md",
+          "sha256": "608dfa61868c802ab41ceaeeefded62871b483d1ebc7b97e3f04130f0df3c956"
+        },
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/copy.csv",
+          "sha256": "6ff168db68f0a0697bd9ffdcd71e6d26b1a23dd866b0e973a3a7e1f22fb9e858"
+        }
+      ],
+      "iniciada_em": "2026-11-03T10:41:00-03:00",
+      "concluida_em": "2026-11-03T10:55:00-03:00",
+      "resumo": "8 textos de anúncio para os 5 conceitos.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 8,
+      "id": "roteiros",
+      "skill": "criativos:roteiros",
+      "agentes": [
+        "criativos:copywriter"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "criativos/conceitos.md",
+          "sha256": "5dfac9b28de742dd22b0614cff76126a6e8e05777216113a829d3d25c2cc3672"
+        },
+        {
+          "arquivo": "pesquisa/voz-do-cliente.md",
+          "sha256": "608dfa61868c802ab41ceaeeefded62871b483d1ebc7b97e3f04130f0df3c956"
+        },
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/roteiros/c01-r1.md",
+          "sha256": "c24ed9c8e78ea0edd4f4a26d13328adb0747f28ba90557b60dd5d390789cda70"
+        },
+        {
+          "arquivo": "criativos/roteiros/c01-r2.md",
+          "sha256": "668f7c89c471fd32e2164359fec7af057a666f3faee1e9b5adadd68929b6a032"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r1.md",
+          "sha256": "c60e977f8630471c8ca3564da3206fecc3553282c30f381428291da43c922bd4"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r2.md",
+          "sha256": "f5f268d53b4a6992d4cc24a0801f9907ebe2042d22afc4788f8bf96d30a13d6e"
+        }
+      ],
+      "iniciada_em": "2026-11-03T10:41:00-03:00",
+      "concluida_em": "2026-11-03T10:56:00-03:00",
+      "resumo": "4 roteiros de vídeo, com 3 ganchos cada.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 9,
+      "id": "revisar-politica",
+      "skill": "criativos:revisar-politica",
+      "agentes": [
+        "criativos:revisor-compliance"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "criativos/copy.csv",
+          "sha256": "6ff168db68f0a0697bd9ffdcd71e6d26b1a23dd866b0e973a3a7e1f22fb9e858"
+        },
+        {
+          "arquivo": "criativos/roteiros/c01-r1.md",
+          "sha256": "c24ed9c8e78ea0edd4f4a26d13328adb0747f28ba90557b60dd5d390789cda70"
+        },
+        {
+          "arquivo": "criativos/roteiros/c01-r2.md",
+          "sha256": "668f7c89c471fd32e2164359fec7af057a666f3faee1e9b5adadd68929b6a032"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r1.md",
+          "sha256": "c60e977f8630471c8ca3564da3206fecc3553282c30f381428291da43c922bd4"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r2.md",
+          "sha256": "f5f268d53b4a6992d4cc24a0801f9907ebe2042d22afc4788f8bf96d30a13d6e"
+        },
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/politica.md",
+          "sha256": "c9d8588c7c5d79638066df32805b56ba0041fda98210f67096f84891c5c0b282"
+        },
+        {
+          "arquivo": "criativos/vereditos-midia.csv",
+          "sha256": "4d71d59c8c4225d6f4a90a642767a74849a870a4ef1154608f6f970ae4720f70"
+        }
+      ],
+      "iniciada_em": "2026-11-03T10:57:00-03:00",
+      "concluida_em": "2026-11-03T11:10:00-03:00",
+      "resumo": "13 peças revisadas: 11 aprovadas, 1 para ajustar e 1 bloqueada.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 10,
+      "id": "producao",
+      "skill": "criativos:producao",
+      "agentes": [
+        "criativos:diretor-criativo",
+        "criativos:revisor-compliance"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "criativos/conceitos.md",
+          "sha256": "5dfac9b28de742dd22b0614cff76126a6e8e05777216113a829d3d25c2cc3672"
+        },
+        {
+          "arquivo": "criativos/copy.csv",
+          "sha256": "6ff168db68f0a0697bd9ffdcd71e6d26b1a23dd866b0e973a3a7e1f22fb9e858"
+        },
+        {
+          "arquivo": "criativos/roteiros/c01-r1.md",
+          "sha256": "c24ed9c8e78ea0edd4f4a26d13328adb0747f28ba90557b60dd5d390789cda70"
+        },
+        {
+          "arquivo": "criativos/roteiros/c01-r2.md",
+          "sha256": "668f7c89c471fd32e2164359fec7af057a666f3faee1e9b5adadd68929b6a032"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r1.md",
+          "sha256": "c60e977f8630471c8ca3564da3206fecc3553282c30f381428291da43c922bd4"
+        },
+        {
+          "arquivo": "criativos/roteiros/c02-r2.md",
+          "sha256": "f5f268d53b4a6992d4cc24a0801f9907ebe2042d22afc4788f8bf96d30a13d6e"
+        },
+        {
+          "arquivo": "criativos/politica.md",
+          "sha256": "c9d8588c7c5d79638066df32805b56ba0041fda98210f67096f84891c5c0b282"
+        },
+        {
+          "arquivo": "criativos/vereditos-midia.csv",
+          "sha256": "4d71d59c8c4225d6f4a90a642767a74849a870a4ef1154608f6f970ae4720f70"
+        },
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "pesquisa/anuncios.csv",
+          "sha256": "cab87783b5f1fee902037049d39b952249ba9457982b419cf0445af9c61f1f48"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "criativos/producao.md",
+          "sha256": "f9218075487045d6595c961f4997f868bba6419cb2aab66fab6d2bd35a810895"
+        },
+        {
+          "arquivo": "criativos/briefing/c01.md",
+          "sha256": "6c6501cef61e4225e06cd19727af574a9961af05fdae076a1b2d1ceb0a2fad23"
+        },
+        {
+          "arquivo": "criativos/briefing/c03.md",
+          "sha256": "3a07111359aa378c9a0d89563742f41c120129e12b4cdce3ae817777d7fda1e0"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c01-4x5-7.html",
+          "sha256": "c53f6d4dc9d34518f151b80634671e356a6fde75f38a0942d469e0930f1a5cee"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c01-9x16-7.html",
+          "sha256": "89ef571be74c48377f0e45a4025fec8237b13124b50dc53f6c50199588bb6635"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c02-4x5-7.html",
+          "sha256": "852371529c262b2adee958d8f729bec2407db5ca5a38e4591364174d45ce1e98"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c02-9x16-7.html",
+          "sha256": "d7eb2ef0bb830d906a7ed9e1d409c2899ecb809a928f11acc38fd5abe1352fa6"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c03-4x5-1.html",
+          "sha256": "4e22f06ecadcbe554b2a209b5b05c2a3bf3babbefb5bc04b6dd85398ac46cb59"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/c03-9x16-1.html",
+          "sha256": "c233f3d732adffa800e28d5919c9419d3ad478ece5fe0dd281a044900d73b5a6"
+        },
+        {
+          "arquivo": "criativos/midia/fonte/montagem.json",
+          "sha256": "5586ce5fe63df27bce40fbf76b49966b2c758b8fe47b50b542578b099c34a069"
+        },
+        {
+          "arquivo": "criativos/midia/c01-4x5-1.mp4",
+          "sha256": "bf1c1671ae383db791347855dcb0a932bc7b77c54264a99b33f2b496395add0d"
+        },
+        {
+          "arquivo": "criativos/midia/c01-4x5-7.png",
+          "sha256": "20da7b76e277ca88c4fd0a2895afad89fb0a64f7a463e627372e8c7ad36eb66b"
+        },
+        {
+          "arquivo": "criativos/midia/c01-9x16-1.mp4",
+          "sha256": "1d4231d00b79581421b850e45c7ab1249519b92e02a6ff6aaf027509b65ec98c"
+        },
+        {
+          "arquivo": "criativos/midia/c01-9x16-7.png",
+          "sha256": "8507a51fc46a37794a6b21ef178bbc1fcd1020cf566f79be41d3740fa58fa19b"
+        },
+        {
+          "arquivo": "criativos/midia/c02-4x5-1.mp4",
+          "sha256": "7b18e0613734c54c04bdaf3f2842e43acf93ba92c53bd52fe2c3b19c80a41740"
+        },
+        {
+          "arquivo": "criativos/midia/c02-4x5-7.png",
+          "sha256": "54e618a2be1f676104b10f00ea23353c6de7c090aebe76a7ba47a636be6a4097"
+        },
+        {
+          "arquivo": "criativos/midia/c02-9x16-1.mp4",
+          "sha256": "988b2926578d085be8815ec75f95730768180aa2aea2389aef56e4fc07243aba"
+        },
+        {
+          "arquivo": "criativos/midia/c02-9x16-7.png",
+          "sha256": "cccdd8e226010b4991985f323a9fe489624a6687c5b57185acd6b414b3e3b0bd"
+        },
+        {
+          "arquivo": "criativos/midia/c03-4x5-1.png",
+          "sha256": "75810948f315b5749bff061d2cdec59f240b2944062b99f4bd8d9c42d21d3f47"
+        },
+        {
+          "arquivo": "criativos/midia/c03-9x16-1.png",
+          "sha256": "368fa2ec41adca03bfd373e31a4b10cb692458c6f316ce4a22f1e25284f472b4"
+        }
+      ],
+      "iniciada_em": "2026-11-03T11:11:00-03:00",
+      "concluida_em": "2026-11-03T11:20:00-03:00",
+      "resumo": "30 arquivos na lista. 6 imagens montadas, duas por conceito do primeiro teste, com a estrutura do anúncio de imagem há mais tempo no ar no mesmo ângulo; as 6 aprovadas na revisão.",
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 11,
+      "id": "planejar-campanha",
+      "skill": "trafego-meta:planejar-campanha",
+      "agentes": [
+        "trafego-meta:media-buyer"
+      ],
+      "status": "feita",
+      "entradas": [
+        {
+          "arquivo": "negocio/brief.yaml",
+          "sha256": "131c2f5abddf8a78b344a6c523e3580ddd0d8ecfd2b172d6287ab652aa4ee96a"
+        },
+        {
+          "arquivo": "negocio/estrategia.md",
+          "sha256": "997b5a69370bebb6f1c6c2ee8b5e6feee1639aa4c5d785e02ac8b33816eb0ed7"
+        },
+        {
+          "arquivo": "criativos/conceitos.md",
+          "sha256": "5dfac9b28de742dd22b0614cff76126a6e8e05777216113a829d3d25c2cc3672"
+        },
+        {
+          "arquivo": "criativos/copy.csv",
+          "sha256": "6ff168db68f0a0697bd9ffdcd71e6d26b1a23dd866b0e973a3a7e1f22fb9e858"
+        },
+        {
+          "arquivo": "criativos/politica.md",
+          "sha256": "1e8f2cdc6bbb7bb82c4ac2f651e1b18ba835dc30b6d8033691387f3e893daf14"
+        },
+        {
+          "arquivo": "criativos/vereditos-midia.csv",
+          "sha256": "238f44ca98b86a5c77f66f03eded9884cf6434fa8146de47c3af2fff365a5dba"
+        },
+        {
+          "arquivo": "criativos/midia/c01-4x5-1.mp4",
+          "sha256": "bf1c1671ae383db791347855dcb0a932bc7b77c54264a99b33f2b496395add0d"
+        },
+        {
+          "arquivo": "criativos/midia/c01-4x5-7.png",
+          "sha256": "20da7b76e277ca88c4fd0a2895afad89fb0a64f7a463e627372e8c7ad36eb66b"
+        },
+        {
+          "arquivo": "criativos/midia/c01-9x16-1.mp4",
+          "sha256": "1d4231d00b79581421b850e45c7ab1249519b92e02a6ff6aaf027509b65ec98c"
+        },
+        {
+          "arquivo": "criativos/midia/c01-9x16-7.png",
+          "sha256": "8507a51fc46a37794a6b21ef178bbc1fcd1020cf566f79be41d3740fa58fa19b"
+        },
+        {
+          "arquivo": "criativos/midia/c02-4x5-1.mp4",
+          "sha256": "7b18e0613734c54c04bdaf3f2842e43acf93ba92c53bd52fe2c3b19c80a41740"
+        },
+        {
+          "arquivo": "criativos/midia/c02-4x5-7.png",
+          "sha256": "54e618a2be1f676104b10f00ea23353c6de7c090aebe76a7ba47a636be6a4097"
+        },
+        {
+          "arquivo": "criativos/midia/c02-9x16-1.mp4",
+          "sha256": "988b2926578d085be8815ec75f95730768180aa2aea2389aef56e4fc07243aba"
+        },
+        {
+          "arquivo": "criativos/midia/c02-9x16-7.png",
+          "sha256": "cccdd8e226010b4991985f323a9fe489624a6687c5b57185acd6b414b3e3b0bd"
+        },
+        {
+          "arquivo": "criativos/midia/c03-4x5-1.png",
+          "sha256": "75810948f315b5749bff061d2cdec59f240b2944062b99f4bd8d9c42d21d3f47"
+        },
+        {
+          "arquivo": "criativos/midia/c03-9x16-1.png",
+          "sha256": "368fa2ec41adca03bfd373e31a4b10cb692458c6f316ce4a22f1e25284f472b4"
+        },
+        {
+          "arquivo": "trafego/perfil.yaml",
+          "sha256": "768c33474209fe32e85fbb1322509be450e9e09216b4f4e55746d9868428ea86"
+        },
+        {
+          "arquivo": "config/teto.json",
+          "sha256": "75aa7a5e82aacea93012b519f98c2a34dbc7526b576c19b2bfb185b8e29d8acf"
+        },
+        {
+          "arquivo": "trafego/auditoria.md",
+          "sha256": "c1e35ae3286ea0ff9346a468dbc93fe8bf1996dcb9b87d4698b559bf0d06eb07"
+        }
+      ],
+      "saidas": [
+        {
+          "arquivo": "trafego/plano.json",
+          "sha256": "b12f2684bc1158da1fbbf05f0dd7dd66838096649ad2fa6cac0ff3450812c3de"
+        },
+        {
+          "arquivo": "trafego/plano.md",
+          "sha256": "e9b4c4102b1b2f99049c9e176431b19b36840ea064e08f9cd957e2725b1aba61"
+        }
+      ],
+      "iniciada_em": "2026-11-03T11:21:00-03:00",
+      "concluida_em": "2026-11-03T11:40:00-03:00",
+      "resumo": "Plano com 12 objetos: 1 campanha, 1 conjunto, 5 criativos e 5 anúncios (uma imagem por conceito e o vídeo do c01 e do c02), R$ 263,55 por dia.",
+      "pergunta": null,
+      "erro": null
+    }
+  ]
+}

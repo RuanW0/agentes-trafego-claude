@@ -1,0 +1,57 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: aula-ja-professores
+dados:
+  nome: Aula Já Professores
+  tipo: indireto
+  site: https://aulaja.example
+  instagram: '@aulaja.professores'
+  pagina_meta_id: '999000000000107'
+  oferta_principal: Plataforma de professores particulares de inglês, preço por aula
+  preco: 60.00
+  pagamento: cartão por aula | pacote de 4 aulas
+  garantia: primeira aula com reembolso
+  bonus: []
+  mecanismo: '"Escolha seu professor e marque no horário que quiser"'
+  provas:
+  - avaliações dos professores na plataforma
+  funil: formulario
+  anuncia_meta: sim
+  anuncios_ativos: 12
+  anuncio_mais_antigo_dias: 95
+  fontes:
+  - https://aulaja.example
+  - https://reclame-aqui.example/aula-ja
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000107
+  confianca: media
+citacoes:
+- texto: Cada semana um professor diferente, ninguém acompanha minha evolução.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/aula-ja/reclamacao-0018
+  data: '2026-05-16'
+  contexto: reclamação sobre Aula Já Professores
+- texto: Remarcar aula é um sofrimento e a cobrança vem igual.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/aula-ja/reclamacao-0019
+  data: '2026-07-29'
+  contexto: reclamação sobre Aula Já Professores
+suspeitos: []
+fontes_consultadas:
+- url: https://aulaja.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://reclame-aqui.example/aula-ja
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000107
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

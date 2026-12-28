@@ -1,0 +1,384 @@
+{
+  "versao": 1,
+  "hash": "b12f2684bc1158da1fbbf05f0dd7dd66838096649ad2fa6cac0ff3450812c3de",
+  "gerado_em": "2026-11-03T11:40:00-03:00",
+  "gerado_por": "trafego-meta:planejar-campanha",
+  "agente": "trafego-meta:media-buyer",
+  "caso_ficticio": true,
+  "cliente": "ingles-destravado",
+  "conta": "act_000000000000000",
+  "tipo_conta": "treino",
+  "prefixo": "TREINO-",
+  "unidade": "centavos",
+  "moeda": "BRL",
+  "teto": {
+    "orcamento_diario_max": 26355,
+    "orcamento_total_max": 790650
+  },
+  "perfil": {
+    "tipo_negocio": "infoproduto",
+    "versao_plugin": "0.1.0"
+  },
+  "fontes": {
+    "brief": "negocio/brief.yaml",
+    "estrategia": "negocio/estrategia.md",
+    "conceitos": "criativos/conceitos.md",
+    "copy": "criativos/copy.csv",
+    "politica": "criativos/politica.md",
+    "vereditos_midia": "criativos/vereditos-midia.csv",
+    "perfil": "trafego/perfil.yaml",
+    "auditoria": "trafego/auditoria.md"
+  },
+  "totais": {
+    "orcamento_diario": 26355,
+    "objetos": 12
+  },
+  "objetos": [
+    {
+      "ref": "camp-1",
+      "tipo": "campaign",
+      "tool": "ads_create_campaign",
+      "nome": "TREINO-2026-11-03_ingles-destravado_vendas_v1",
+      "pai_ref": null,
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_vendas_v1",
+        "objective": "OUTCOME_SALES",
+        "status": "PAUSED",
+        "special_ad_categories": [
+          "NONE"
+        ],
+        "daily_budget": 26355,
+        "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+        "spend_cap": 790650
+      }
+    },
+    {
+      "ref": "conj-1",
+      "tipo": "adset",
+      "tool": "ads_create_ad_set",
+      "nome": "TREINO-2026-11-03_ingles-destravado_advantage-br_v1",
+      "pai_ref": "camp-1",
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_advantage-br_v1",
+        "status": "PAUSED",
+        "optimization_goal": "OFFSITE_CONVERSIONS",
+        "billing_event": "IMPRESSIONS",
+        "promoted_object": {
+          "pixel_id": "000000000000001",
+          "custom_event_type": "PURCHASE"
+        },
+        "targeting": {
+          "geo_locations": {
+            "countries": [
+              "BR"
+            ]
+          },
+          "targeting_automation": {
+            "advantage_audience": 1
+          }
+        }
+      }
+    },
+    {
+      "ref": "cria-1",
+      "tipo": "creative",
+      "tool": "ads_create_creative",
+      "nome": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+      "pai_ref": null,
+      "conceito": "c01",
+      "copy": "c01-v1",
+      "midia": [
+        "criativos/midia/c01-9x16-1.mp4",
+        "criativos/midia/c01-4x5-1.mp4"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+        "object_story_spec": {
+          "page_id": "000000000000002",
+          "video_data": {
+            "message": "Você entende tudo, mas na hora de responder dá branco?\n\nEu também travava. Traduzia tudo na cabeça e, quando terminava, a conversa já tinha passado.\n\nNo Inglês Destravado você treina a fala na aula ao vivo de conversação, toda semana. Curso gravado, R$ 497 ou 12x, com 7 dias de garantia.\n\nToque em saiba mais.",
+            "title": "Destrave seu inglês e fale sem medo",
+            "link_description": "Curso gravado com a Renata",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://ingles-destravado.example/curso"
+              }
+            }
+          }
+        },
+        "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+      }
+    },
+    {
+      "ref": "cria-2",
+      "tipo": "creative",
+      "tool": "ads_create_creative",
+      "nome": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+      "pai_ref": null,
+      "conceito": "c02",
+      "copy": "c02-v1",
+      "midia": [
+        "criativos/midia/c02-9x16-1.mp4",
+        "criativos/midia/c02-4x5-1.mp4"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+        "object_story_spec": {
+          "page_id": "000000000000002",
+          "video_data": {
+            "message": "Larguei quatro aplicativos de inglês. O que funcionou foi o contrário do que eles fazem.\n\nApp ensina palavra solta, e curso gravado sozinho deixa você largar na segunda semana. Aqui tem aula ao vivo de conversação toda semana e grupo de prática no WhatsApp.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+            "title": "Desta vez você termina o curso",
+            "link_description": "Inglês Destravado",
+            "call_to_action": {
+              "type": "LEARN_MORE",
+              "value": {
+                "link": "https://ingles-destravado.example/curso"
+              }
+            }
+          }
+        },
+        "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+      }
+    },
+    {
+      "ref": "cria-3",
+      "tipo": "creative",
+      "tool": "ads_create_creative",
+      "nome": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+      "pai_ref": null,
+      "conceito": "c03",
+      "copy": "c03-v1",
+      "midia": [
+        "criativos/midia/c03-4x5-1.png",
+        "criativos/midia/c03-9x16-1.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+        "object_story_spec": {
+          "page_id": "000000000000002",
+          "link_data": {
+            "link": "https://ingles-destravado.example/curso",
+            "message": "\"Eu tinha vergonha do meu sotaque. Hoje eu falo, com erro e tudo.\"\n\nDepoimento de um aluno do Inglês Destravado, com autorização. A turma ao vivo é só de adultos.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+            "name": "Perca a vergonha de falar inglês",
+            "description": "Nota 4,9 em 87 avaliações",
+            "call_to_action": {
+              "type": "LEARN_MORE"
+            }
+          }
+        },
+        "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+      }
+    },
+    {
+      "ref": "cria-4",
+      "tipo": "creative",
+      "tool": "ads_create_creative",
+      "nome": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+      "pai_ref": null,
+      "conceito": "c01",
+      "copy": "c01-v1",
+      "midia": [
+        "criativos/midia/c01-4x5-7.png",
+        "criativos/midia/c01-9x16-7.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+        "object_story_spec": {
+          "page_id": "000000000000002",
+          "link_data": {
+            "link": "https://ingles-destravado.example/curso",
+            "message": "Você entende tudo, mas na hora de responder dá branco?\n\nEu também travava. Traduzia tudo na cabeça e, quando terminava, a conversa já tinha passado.\n\nNo Inglês Destravado você treina a fala na aula ao vivo de conversação, toda semana. Curso gravado, R$ 497 ou 12x, com 7 dias de garantia.\n\nToque em saiba mais.",
+            "name": "Destrave seu inglês e fale sem medo",
+            "description": "Curso gravado com a Renata",
+            "call_to_action": {
+              "type": "LEARN_MORE"
+            }
+          }
+        },
+        "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+      }
+    },
+    {
+      "ref": "cria-5",
+      "tipo": "creative",
+      "tool": "ads_create_creative",
+      "nome": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+      "pai_ref": null,
+      "conceito": "c02",
+      "copy": "c02-v1",
+      "midia": [
+        "criativos/midia/c02-4x5-7.png",
+        "criativos/midia/c02-9x16-7.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+        "object_story_spec": {
+          "page_id": "000000000000002",
+          "link_data": {
+            "link": "https://ingles-destravado.example/curso",
+            "message": "Larguei quatro aplicativos de inglês. O que funcionou foi o contrário do que eles fazem.\n\nApp ensina palavra solta, e curso gravado sozinho deixa você largar na segunda semana. Aqui tem aula ao vivo de conversação toda semana e grupo de prática no WhatsApp.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+            "name": "Desta vez você termina o curso",
+            "description": "Inglês Destravado",
+            "call_to_action": {
+              "type": "LEARN_MORE"
+            }
+          }
+        },
+        "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+      }
+    },
+    {
+      "ref": "anun-1",
+      "tipo": "ad",
+      "tool": "ads_create_ad",
+      "nome": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+      "pai_ref": "conj-1",
+      "criativo_ref": "cria-1",
+      "conceito": "c01",
+      "copy": "c01-v1",
+      "midia": [
+        "criativos/midia/c01-9x16-1.mp4",
+        "criativos/midia/c01-4x5-1.mp4"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+        "status": "PAUSED"
+      }
+    },
+    {
+      "ref": "anun-2",
+      "tipo": "ad",
+      "tool": "ads_create_ad",
+      "nome": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+      "pai_ref": "conj-1",
+      "criativo_ref": "cria-2",
+      "conceito": "c02",
+      "copy": "c02-v1",
+      "midia": [
+        "criativos/midia/c02-9x16-1.mp4",
+        "criativos/midia/c02-4x5-1.mp4"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+        "status": "PAUSED"
+      }
+    },
+    {
+      "ref": "anun-3",
+      "tipo": "ad",
+      "tool": "ads_create_ad",
+      "nome": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+      "pai_ref": "conj-1",
+      "criativo_ref": "cria-3",
+      "conceito": "c03",
+      "copy": "c03-v1",
+      "midia": [
+        "criativos/midia/c03-4x5-1.png",
+        "criativos/midia/c03-9x16-1.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+        "status": "PAUSED"
+      }
+    },
+    {
+      "ref": "anun-4",
+      "tipo": "ad",
+      "tool": "ads_create_ad",
+      "nome": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+      "pai_ref": "conj-1",
+      "criativo_ref": "cria-4",
+      "conceito": "c01",
+      "copy": "c01-v1",
+      "midia": [
+        "criativos/midia/c01-4x5-7.png",
+        "criativos/midia/c01-9x16-7.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+        "status": "PAUSED"
+      }
+    },
+    {
+      "ref": "anun-5",
+      "tipo": "ad",
+      "tool": "ads_create_ad",
+      "nome": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+      "pai_ref": "conj-1",
+      "criativo_ref": "cria-5",
+      "conceito": "c02",
+      "copy": "c02-v1",
+      "midia": [
+        "criativos/midia/c02-4x5-7.png",
+        "criativos/midia/c02-9x16-7.png"
+      ],
+      "payload": {
+        "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+        "status": "PAUSED"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "orcamento_dentro_do_teto",
+      "ok": true,
+      "detalhe": "26355 <= 26355"
+    },
+    {
+      "id": "tudo_pausado",
+      "ok": true,
+      "detalhe": "7 de 7 com status PAUSED"
+    },
+    {
+      "id": "prefixo_e_nomenclatura",
+      "ok": true,
+      "detalhe": "12 de 12 nomes batem com a regex"
+    },
+    {
+      "id": "politica_aprovada",
+      "ok": true,
+      "detalhe": "copy c01-v1, c02-v1, c03-v1 com veredito aprovado"
+    },
+    {
+      "id": "midia_presente",
+      "ok": true,
+      "detalhe": "5 de 5 anúncios com arquivo em criativos/midia/"
+    },
+    {
+      "id": "midia_aprovada",
+      "ok": true,
+      "detalhe": "10 de 10 arquivos com veredito aprovado em criativos/vereditos-midia.csv"
+    },
+    {
+      "id": "nome_com_gancho",
+      "ok": true,
+      "detalhe": "5 de 5 anúncios e 5 de 5 criativos com o gancho do arquivo no nome"
+    },
+    {
+      "id": "imagem_por_conceito",
+      "ok": true,
+      "detalhe": "3 de 3 conceitos com imagem aprovada têm anúncio de imagem"
+    },
+    {
+      "id": "so_inteiros",
+      "ok": true,
+      "detalhe": "todos os números são inteiros"
+    },
+    {
+      "id": "ids_preenchidos",
+      "ok": true,
+      "detalhe": "nenhum id faltando"
+    },
+    {
+      "id": "visual_distinto_por_anuncio",
+      "ok": true,
+      "detalhe": "5 anúncios com visual próprio"
+    },
+    {
+      "id": "cta_conhecido",
+      "ok": true,
+      "detalhe": "5 botões na lista conhecida"
+    }
+  ]
+}

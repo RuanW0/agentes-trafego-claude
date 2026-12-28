@@ -1,0 +1,136 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:diagnostico
+agente: negocio:estrategista
+gerado_em: 2026-11-03
+caso_ficticio: true
+
+fonte:
+  ficha: negocio/ficha.yaml
+  ficha_sha256: "71f23ace4f1b475101f06050753d3fc03d157c614010894ce9ab2f2e989f5656"
+
+negocio:
+  nome: Inglês Destravado
+  slug: ingles-destravado
+  responsavel: Renata Albuquerque
+  cidade: Recife
+  uf: PE
+  tipo_negocio: infoproduto
+  tipo_negocio_motivo: Vende curso gravado todo dia, com pagamento na Cakto, sem abrir e fechar turma.
+  nicho: curso de inglês
+  slug_nicho: ingles
+  regulado: []
+  responsavel_tecnico: null
+  site: https://ingles-destravado.example
+  redes:
+    instagram: null
+    youtube: null
+    tiktok: null
+    outras: []
+  fuso: America/Recife
+  moeda: BRL
+
+ofertas:
+  - id: curso
+    nome: Inglês Destravado
+    principal: true
+    formato: curso gravado
+    preco: 497.00
+    parcelamento: 12x
+    checkout: cakto
+    funil: pagina
+    tipo_negocio: null
+    pagina_url: https://ingles-destravado.example/curso
+    garantia_dias: 7
+    bonus: [grupo de prática no WhatsApp]
+    margem_contribuicao: 0.55
+  - id: mentoria
+    nome: Destrava 90
+    principal: false
+    formato: mentoria
+    preco: 2970.00
+    parcelamento: null
+    checkout: whatsapp
+    funil: ponte_whatsapp
+    tipo_negocio: servico-local-whatsapp
+    pagina_url: null
+    garantia_dias: null
+    bonus: []
+    margem_contribuicao: null
+
+local:
+  atende_no_local: false
+  endereco_ou_bairro: null
+  raio_km: null
+
+publico:
+  descricao: Adultos de 25 a 45 anos que estudaram inglês na escola e travam para falar
+  idade_min: 25
+  idade_max: 45
+  regioes: [BR]
+
+diferenciais:
+  - aula ao vivo de conversação toda semana
+  - professora com 12 anos de sala de aula
+provas:
+  - {tipo: numero, texto: 312 alunos formados, url: null}
+  - {tipo: depoimento, texto: "nota 4,9 em 87 avaliações de alunos", url: null}
+concorrentes_conhecidos:
+  - {nome: Fala Já, site_ou_perfil: "https://falaja.example"}
+
+historico:
+  ja_anunciou: true
+  conta_anuncios: act_000000000000000
+  pagamento: pre_pago
+  pixel: null
+  capi: null
+  verba_media_mensal: 9000.00
+  cpa_medio: null
+  roas_medio: null
+  recompra_por_ano: null
+  observacoes: null
+
+perfil_extra:
+  lancamento: {captacao_inicio: null, abre_em: null, fecha_em: null, evento_em: null, meta_inscritos: null}
+  servico: {taxa_fechamento_percentual: null, tempo_resposta_horas: null, quem_responde: null}
+  whatsapp_ligado_na_pagina: nao_sei
+  b2b: {formulario_id: null}
+
+verba:
+  mensal_atual: 9000.00
+  meta_mensal: 30000.00
+
+objetivo:
+  tipo: vendas_mes
+  valor: null
+
+unit_economics:
+  fator_imposto: 0.8785
+  oferta_base: curso
+  cpa_break_even_caixa: 273.35
+  cpa_break_even: 240.14
+  cpa_teto: 191.35
+  roas_break_even_caixa: 1.82
+  roas_break_even: 2.07
+  orcamento_diario_max: 263.55
+
+prontidao:
+  nota: 79
+  itens:
+    - {id: oferta_definida, ok: true, peso: 10, nota: "Oferta principal com preço e Cakto."}
+    - {id: margem_conhecida, ok: true, peso: 15, nota: "Sobram 55% de cada venda."}
+    - {id: verba_cabe_no_teste, ok: true, peso: 15, nota: "Cabem cerca de 32 vendas por mês no break-even."}
+    - {id: destino_pronto, ok: true, peso: 10, nota: "O anúncio leva para a página do curso."}
+    - {id: pixel_instalado, ok: false, peso: 10, nota: "Dá para testar só depois de instalar o Pixel; sem ele a Meta não sabe quem comprou. A soma daria 90; sem o Pixel, a nota fica em 79."}
+    - {id: conta_anuncios, ok: true, peso: 10, nota: "Conta de treino informada."}
+    - {id: provas, ok: true, peso: 10, nota: "312 alunos formados e nota 4,9."}
+    - {id: publico_descrito, ok: true, peso: 5, nota: "Público descrito em uma frase."}
+    - {id: diferenciais, ok: true, peso: 5, nota: "Aula ao vivo semanal e 12 anos de sala de aula."}
+    - {id: regulado_resolvido, ok: true, peso: 10, nota: "Curso de idioma não tem regra de conselho."}
+
+pendencias:
+  - O Pixel da Meta está instalado na página do curso? Se não souber, a auditoria da conta confere.
+  - Quanto sobra de cada venda da mentoria Destrava 90, depois dos custos?
+  - Quem responde o WhatsApp da mentoria e em quanto tempo?
+  - De cada 10 pessoas que chamam no WhatsApp sobre a mentoria, quantas viram cliente?

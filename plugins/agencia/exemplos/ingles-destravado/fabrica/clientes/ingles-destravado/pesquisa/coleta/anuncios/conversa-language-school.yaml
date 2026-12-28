@@ -1,0 +1,73 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: conversa-language-school
+anuncios:
+- id: '999100000000041'
+  plataforma: meta
+  fonte: chrome
+  concorrente: conversa-language-school
+  pagina_nome: Conversa Language School
+  pagina_id: '999000000000105'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000041
+  data_inicio: '2026-09-04'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 60
+  variacoes: 2
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: Turmas de até 8 alunos em Boa Viagem. Matrícula aberta.
+  titulo: Turmas pequenas em Recife
+  descricao: ''
+  cta: Enviar mensagem
+  url_destino: https://conversaschool.example/matricula
+  angulo: oferta
+  gancho: Turmas de até 8 alunos em Boa Viagem
+  oferta: matrícula aberta
+  prova: nenhuma
+  persona: adulto de Recife
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+- id: '999100000000042'
+  plataforma: meta
+  fonte: chrome
+  concorrente: conversa-language-school
+  pagina_nome: Conversa Language School
+  pagina_id: '999000000000105'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000042
+  data_inicio: '2026-10-18'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 16
+  variacoes: 1
+  posicionamentos:
+  - instagram
+  formato: video
+  duracao_s: 20
+  texto_principal: Aula experimental grátis com professor nativo.
+  titulo: Aula experimental
+  descricao: ''
+  cta: Enviar mensagem
+  url_destino: https://conversaschool.example/experimental
+  angulo: oferta
+  gancho: Aula experimental grátis com professor nativo
+  oferta: aula experimental grátis
+  prova: autoridade
+  persona: adulto de Recife
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000105
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

@@ -1,0 +1,58 @@
+{
+  "name": "fabrica-trafego-ia",
+  "description": "Agentes de tráfego pago para o Claude Code: diagnóstico do negócio, pesquisa de mercado, criativos e operação de tráfego na Meta. Gratuito. Tudo nasce pausado; quem liga campanha é você.",
+  "owner": {
+    "name": "RuanW0"
+  },
+  "plugins": [
+    {
+      "name": "negocio",
+      "source": "./plugins/negocio",
+      "description": "Ficha do negócio, diagnóstico, contas de break-even e pesquisa de mercado a fundo, com concorrentes, voz do cliente, anúncios ativos e estratégia.",
+      "category": "trafego-pago",
+      "tags": [
+        "diagnostico",
+        "pesquisa-de-mercado",
+        "concorrentes",
+        "biblioteca-de-anuncios"
+      ]
+    },
+    {
+      "name": "criativos",
+      "source": "./plugins/criativos",
+      "description": "Análise de criativos, conceitos para teste, roteiros, copy de anúncio e revisão de política da Meta e de nichos regulados no Brasil.",
+      "category": "trafego-pago",
+      "tags": [
+        "criativos",
+        "roteiros",
+        "copy",
+        "politica-de-anuncios"
+      ]
+    },
+    {
+      "name": "trafego-meta",
+      "source": "./plugins/trafego-meta",
+      "description": "Conexão com o Meta Ads MCP, auditoria da conta, piloto automático da ficha do negócio até o plano, plano de campanha com hash, criação sempre pausada, relatório e botão de parar tudo. Instala junto negocio e criativos.",
+      "category": "trafego-pago",
+      "tags": [
+        "meta-ads",
+        "campanhas",
+        "piloto",
+        "relatorio",
+        "guarda-de-dinheiro"
+      ]
+    },
+    {
+      "name": "agencia",
+      "source": "./plugins/agencia",
+      "description": "Para vários clientes: ciclo completo com pontos de decisão humanos, vários clientes, proposta comercial e rotina diária de leitura. Instala junto negocio, criativos e trafego-meta.",
+      "category": "trafego-pago",
+      "tags": [
+        "agencia",
+        "multi-cliente",
+        "proposta",
+        "rotina"
+      ]
+    }
+  ]
+}

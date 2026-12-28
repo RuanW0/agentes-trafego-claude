@@ -1,0 +1,160 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: fala-ja
+anuncios:
+- id: '999100000000001'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fala-ja
+  pagina_nome: Fala Já Cursos
+  pagina_id: '999000000000101'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000001
+  data_inicio: '2026-06-14'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 142
+  variacoes: 4
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 22
+  texto_principal: Você entende inglês mas trava na hora de falar? No Fala Já você conversa desde a primeira aula.
+  titulo: Converse desde a primeira aula
+  descricao: Teste por 7 dias
+  cta: Saiba mais
+  url_destino: https://falaja.example/curso
+  angulo: dor
+  gancho: Você entende inglês mas trava na hora de falar?
+  oferta: garantia de 7 dias
+  prova: nenhuma
+  persona: adulto que entende mas não fala
+  observacoes: tipo_gancho=pergunta;
+  coletado_em: '2026-11-03'
+- id: '999100000000002'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fala-ja
+  pagina_nome: Fala Já Cursos
+  pagina_id: '999000000000101'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000002
+  data_inicio: '2026-08-20'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 75
+  variacoes: 2
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: Mais de 40 mil alunos já destravaram o inglês com o método Fala Primeiro.
+  titulo: Método Fala Primeiro
+  descricao: R$ 397 em 12x
+  cta: Comprar agora
+  url_destino: https://falaja.example/curso
+  angulo: prova_social
+  gancho: Mais de 40 mil alunos já destravaram o inglês
+  oferta: R$ 397 em 12x
+  prova: numero
+  persona: adulto iniciante
+  observacoes: tipo_gancho=numero;
+  coletado_em: '2026-11-03'
+- id: '999100000000003'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fala-ja
+  pagina_nome: Fala Já Cursos
+  pagina_id: '999000000000101'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000003
+  data_inicio: '2026-10-01'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 33
+  variacoes: 1
+  posicionamentos:
+  - instagram
+  formato: carrossel
+  duracao_s: null
+  texto_principal: 5 erros que todo brasileiro comete ao falar inglês. O terceiro é o mais comum.
+  titulo: 5 erros do brasileiro
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://falaja.example/5-erros
+  angulo: educativo
+  gancho: 5 erros que todo brasileiro comete ao falar inglês
+  oferta: ''
+  prova: nenhuma
+  persona: adulto que estudou na escola
+  observacoes: tipo_gancho=lista;
+  coletado_em: '2026-11-03'
+- id: '999100000000004'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fala-ja
+  pagina_nome: Fala Já Cursos
+  pagina_id: '999000000000101'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000004
+  data_inicio: '2026-10-22'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 12
+  variacoes: 1
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 15
+  texto_principal: 'Black Friday Fala Já: 40% de desconto só nesta semana.'
+  titulo: 40% off no Fala Já
+  descricao: Só nesta semana
+  cta: Comprar agora
+  url_destino: https://falaja.example/black-friday
+  angulo: urgencia
+  gancho: Black Friday Fala Já
+  oferta: 40% de desconto
+  prova: nenhuma
+  persona: quem já pensou em comprar
+  observacoes: tipo_gancho=afirmacao_forte; teste recente
+  coletado_em: '2026-11-03'
+- id: '999100000000005'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fala-ja
+  pagina_nome: Fala Já Cursos
+  pagina_id: '999000000000101'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000005
+  data_inicio: '2026-09-10'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 54
+  variacoes: 3
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 35
+  texto_principal: Eu tinha vergonha de falar inglês até no karaokê. Hoje faço reunião com o time de fora.
+  titulo: Do medo à reunião em inglês
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://falaja.example/curso
+  angulo: prova_social
+  gancho: Eu tinha vergonha de falar inglês até no karaokê
+  oferta: ''
+  prova: depoimento
+  persona: profissional que precisa de inglês no trabalho
+  observacoes: tipo_gancho=depoimento;
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000101
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

@@ -1,0 +1,88 @@
+# Ficha do seu negócio
+# Caso fictício: Clínica Vértice. A clínica, a médica e o registro no conselho não existem; preço e verba ficam em branco até o kit do módulo M16.
+# Escreva a resposta depois dos dois-pontos. Deixe em branco o que não souber.
+# Dinheiro em reais, só o número: 497 ou 497.50 (sem R$).
+versao: 1
+preenchida_por: aluno            # aluno ou entrevista
+preenchida_em: 2026-11-05
+caso_ficticio: true
+
+negocio:
+  nome: Clínica Vértice
+  o_que_vende: Consultas e procedimentos de dermatologia para adultos em Goiânia, com agendamento pelo WhatsApp.
+  tipo: servico_com_agenda       # curso_online, servico_com_agenda, loja_online, loja_fisica, venda_para_empresas, nao_sei
+  momento: perpetuo              # perpetuo (vende todo dia), lancamento (abre e fecha turma), nao_sei
+  responsavel: Marina Teles
+  cidade: Goiânia
+  uf: GO
+  nicho_regulado: [medicina]     # nenhum, nao_sei, medicina, odontologia, advocacia, psicologia, nutricao, fisioterapia, estetica_biomedicina, veterinaria, farmacia, outra_saude, remedio_cosmetico_suplemento, apostas, credito_investimento, bebida_alcoolica, imoveis, vagas_emprego
+  responsavel_tecnico:           # só em saúde e advocacia: quem assina o anúncio
+    nome: Helena Prado (fictícia)
+    conselho: crm                # crm, cro, crp, crn, crefito, crbm, crmv, crf, oab, outro
+    numero: "00000"              # registro fictício do caso de treino
+    uf: GO
+    rqe: "0000"                  # RQE fictício de dermatologia
+  site: https://clinica-vertice.example
+  redes:
+    instagram:
+    youtube:
+    tiktok:
+    outras: []
+
+ofertas:
+  - nome: Consulta dermatológica
+    principal: true
+    formato: consulta presencial
+    preco:
+    parcelamento:
+    como_recebe: whatsapp        # cakto, hotmart, kiwify, eduzz, ticto, braip, monetizze, greenn, shopify, nuvemshop, mercado_livre, shopee, pix_ou_link, loja_fisica, whatsapp, agenda, formulario, proposta, outro
+    link:
+    garantia_dias:
+    bonus: []
+    margem_percentual:           # quanto sobra de cada consulta, em %, depois de pagar custos e taxas
+    custo_por_venda:             # ou: quanto custa atender uma consulta, em reais
+
+local:
+  atende_no_local: sim           # sim se o cliente vai até você ou você vai até ele numa região
+  endereco_ou_bairro: Setor Bueno
+  raio_km: 8
+
+publico:
+  quem_compra: Adultos de 25 a 55 anos de Goiânia que querem cuidar de acne, manchas e pintas com dermatologista
+  idade_min: 25
+  idade_max: 55
+  regioes: [GO]
+
+diferenciais: [consulta com dermatologista com título de especialista, retorno em até 30 dias incluso]
+provas: [nota 4,8 em 120 avaliações no Google]
+concorrentes_conhecidos: []      # - nome: ...  site_ou_perfil: ...
+
+vendas:                          # se você fecha a venda conversando (a consulta, no WhatsApp)
+  de_10_conversas_quantas_fecham: 3
+  responde_em_horas: 2
+  quem_responde: secretária
+  whatsapp_ligado_na_pagina: sim   # sim, nao, nao_sei
+
+lancamento:                      # só se você abre e fecha turma
+  captacao_inicio:
+  evento:
+  carrinho_abre:
+  carrinho_fecha:
+  meta_inscritos:
+
+recompra_por_ano: 2
+
+anuncios:
+  ja_anunciou: nao               # sim, nao, nao_sei
+  conta_anuncios:                # act_ seguido de números, se souber
+  pagamento: nao_sei             # pre_pago, pos_pago, nao_sei
+  pixel_instalado: nao_sei       # sim, nao, nao_sei
+  verba_media_mensal:
+
+verba:
+  mensal:                        # quanto pode pagar à Meta por mês
+  quer_chegar_a:                 # quanto quer pagar por mês quando estiver dando certo
+
+objetivo:
+  tipo: agendamentos_mes         # vendas_mes, leads_mes, agendamentos_mes, visitas_mes, faturamento_mes, nao_sei
+  valor:

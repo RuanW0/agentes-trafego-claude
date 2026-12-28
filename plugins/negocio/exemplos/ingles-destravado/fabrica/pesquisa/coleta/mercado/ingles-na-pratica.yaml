@@ -1,0 +1,53 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: ingles-na-pratica
+dados:
+  nome: Inglês na Prática Online
+  tipo: direto
+  site: https://inglesnapratica.example
+  instagram: '@inglesnapratica.online'
+  pagina_meta_id: '999000000000103'
+  oferta_principal: Curso gravado de inglês do dia a dia, aulas curtas
+  preco: 297.00
+  pagamento: pix | 10x cartao
+  garantia: 7 dias
+  bonus:
+  - apostila em PDF
+  mecanismo: '"Inglês do dia a dia em 15 minutos por dia"'
+  provas:
+  - nota 4,6 nas avaliações do próprio site
+  funil: pagina
+  anuncia_meta: sim
+  anuncios_ativos: 8
+  anuncio_mais_antigo_dias: 35
+  fontes:
+  - https://inglesnapratica.example
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000103
+  confianca: media
+citacoes:
+- texto: 15 minutos por dia é o que eu consigo com dois filhos. Por isso escolhi.
+  fonte: site
+  url: https://inglesnapratica.example/depoimentos
+  data: '2026-04-18'
+  contexto: depoimento escolhido pela marca
+- texto: Bom pra quem tá começando. Quem já estudou na escola acha básico demais.
+  fonte: forum
+  url: https://forum.example/t/ingles-na-pratica-vale
+  data: '2026-06-09'
+  contexto: tópico sobre Inglês na Prática Online
+suspeitos: []
+fontes_consultadas:
+- url: https://inglesnapratica.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000103
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

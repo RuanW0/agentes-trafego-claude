@@ -1,0 +1,27 @@
+# Ficha do cliente na agência (docs/contratos.md 4.16)
+# Os dados do negócio ficam em negocio/ficha.yaml. Aqui fica só o que a agência
+# precisa para organizar a carteira. Sem telefone, e-mail ou CPF de ninguém.
+versao: 1
+gerado_por: agencia:multi-cliente
+slug: clinica-vertice
+nome: "Clínica Vértice"
+caso_ficticio: true
+status: onboarding      # onboarding, treino, ativo, pausado, encerrado
+criado_em: 2026-11-05
+entrada_na_rotina: true   # false tira o cliente da rotina diária sem encerrar
+alertas_conferidos: []    # ids da Meta que você conferiu no Gerenciador (/agencia:multi-cliente conferi)
+
+acesso_meta:
+  forma: nao_definido     # conta_propria, parceiro_no_bm, nao_definido (app_review fica fora da 0.1)
+  conferido_em:           # data em que você conferiu o acesso, AAAA-MM-DD
+
+contrato:
+  modelo: nao_definido    # fee_fixo, percentual_verba, hibrido, implantacao, treino, nao_definido
+  fee_mensal:             # reais por mês, só o número
+  percentual_verba:       # de 0 a 100
+  setup:                  # reais, só em implantacao
+  inicio:                 # AAAA-MM-DD
+  proposta: comercial/proposta.md
+
+responsavel_na_agencia: Agência Modelo (fictícia)
+observacoes: Segundo caso de treino do curso para agência (módulo M16). Nicho regulado pelo CFM.

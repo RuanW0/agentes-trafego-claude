@@ -1,0 +1,115 @@
+{
+  "versao": 1,
+  "gerado_por": "agencia:proposta",
+  "atualizado_em": "2026-11-03",
+  "confirmado_por_humano": false,
+  "unidade": "reais e dolares com duas casas; cada campo diz qual",
+  "cambio": {
+    "brl_por_usd": 5.5,
+    "data": "2026-11-03",
+    "fonte": "valor de referência do relatório 12; confira a PTAX do dia no site do Banco Central antes de enviar",
+    "confirmado": false
+  },
+  "carteira": {
+    "contas_min": 30,
+    "contas_max": 50,
+    "fonte": "coluna in-house do relatório pesquisa/12 (3 pessoas, 30 a 50 contas, ou cerca de 17 contas por pessoa), heurística sem amostra",
+    "contas_por_pessoa_max": 17
+  },
+  "stack_usd_mes": [
+    {
+      "item": "Claude Team premium, 3 a 4 assentos (US$ 125 por assento)",
+      "min": 375,
+      "max": 500,
+      "incluir": true,
+      "fonte": "claude.com/pricing, lido em 2026-11-03 (relatório 12: 3 assentos Team premium, US$ 375)"
+    },
+    {
+      "item": "Claude API para as rotinas agendadas (relatório diário e pesquisa semanal)",
+      "min": 1500,
+      "max": 3000,
+      "incluir": true,
+      "fonte": "relatório 12: US$ 1.500 a 3.000 numa operação de 30 a 50 contas"
+    },
+    {
+      "item": "Higgsfield para gerar criativos (opcional)",
+      "min": 0,
+      "max": 1500,
+      "incluir": true,
+      "fonte": "relatório 12: US$ 800 a 1.500 in-house; zero no modo só briefing"
+    },
+    {
+      "item": "Stape (API de Conversões no servidor)",
+      "min": 20,
+      "max": 100,
+      "incluir": true,
+      "fonte": "stape.io/pricing, lido em 2026-11-03 (relatório 12)"
+    },
+    {
+      "item": "Supabase (registro de ações e painéis)",
+      "min": 25,
+      "max": 85,
+      "incluir": true,
+      "fonte": "supabase.com/pricing, lido em 2026-11-03 (relatório 12: US$ 25 a 40 numa operação solo, US$ 85 in-house)"
+    },
+    {
+      "item": "Apify para coleta paga de anúncios (opcional)",
+      "min": 0,
+      "max": 0,
+      "incluir": false,
+      "fonte": "[validar preço em apify.com/pricing]; desligado por padrão"
+    },
+    {
+      "item": "Meta Ads MCP oficial",
+      "min": 0,
+      "max": 0,
+      "incluir": true,
+      "fonte": "sem taxa no beta (relatório 08); [validar preço depois do beta]"
+    }
+  ],
+  "humanos_que_ficam": {
+    "pessoas_min": 3,
+    "pessoas_max": 4,
+    "custo_pessoa_min": 6000.0,
+    "custo_pessoa_max": 13000.0,
+    "papeis": [
+      "estratégia e relação com o cliente",
+      "criativo e gravação",
+      "atendimento e leads",
+      "aprovação de verba e ativação"
+    ],
+    "fonte": "pleno PJ R$ 6.000 a 13.000 por mês (relatório 08, Contabilidade Conforme 2026; confiança média)"
+  },
+  "equipe_tradicional": {
+    "pessoas_min": 10,
+    "pessoas_max": 20,
+    "custo_pessoa_min": 6000.0,
+    "custo_pessoa_max": 13000.0,
+    "papeis": [
+      "gestores de tráfego",
+      "designers e editores",
+      "copy",
+      "atendimento",
+      "coordenação"
+    ],
+    "fonte": "pleno PJ R$ 6.000 a 13.000 (relatório 08); CLT média R$ 4.063 (Glassdoor, jun/2026), acima de R$ 6.500 com encargos"
+  },
+  "precos_api_usd_por_milhao": {
+    "data": "2026-11-03",
+    "fonte": "platform.claude.com/docs/en/about-claude/pricing (relatório 12); [validar antes de publicar]",
+    "opus": {
+      "entrada": 4.0,
+      "saida": 20.0
+    },
+    "sonnet": {
+      "entrada": 2.0,
+      "saida": 10.0
+    },
+    "haiku": {
+      "entrada": 0.1,
+      "saida": 0.5,
+      "observacao": "até 100 mil tokens de prompt; acima disso US$ 0,50 e US$ 2,50"
+    },
+    "parte_entrada_quando_so_total": 0.8
+  }
+}

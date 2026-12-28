@@ -1,0 +1,59 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: fluent-executive
+dados:
+  nome: Fluent Executive
+  tipo: direto
+  site: https://fluentexecutive.example
+  instagram: '@fluentexecutive.br'
+  pagina_meta_id: '999000000000104'
+  oferta_principal: Mentoria individual de inglês para profissionais, preço só no WhatsApp
+  preco: null
+  pagamento: não informado na página
+  garantia: null
+  bonus: []
+  mecanismo: '"Inglês para reuniões em 90 dias com coach particular"'
+  provas:
+  - logos de empresas atendidas
+  - avaliações no Google
+  funil: ponte_whatsapp
+  anuncia_meta: sim
+  anuncios_ativos: 6
+  anuncio_mais_antigo_dias: 74
+  fontes:
+  - https://fluentexecutive.example
+  - https://maps.example/fluent-executive
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000104
+  confianca: media
+citacoes:
+- texto: O coach me preparou pra apresentação em inglês em três semanas. Caro, mas resolveu.
+  fonte: google_avaliacoes
+  url: https://maps.example/fluent-executive
+  data: '2026-03-11'
+  contexto: avaliação 5 estrelas
+- texto: Queria um preço na página. Ter que chamar no WhatsApp pra saber quanto custa me fez desistir.
+  fonte: google_avaliacoes
+  url: https://maps.example/fluent-executive
+  data: '2026-07-07'
+  contexto: avaliação 2 estrelas
+suspeitos: []
+fontes_consultadas:
+- url: https://fluentexecutive.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://maps.example/fluent-executive
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000104
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias:
+- Preço da mentoria não é público; só no WhatsApp.

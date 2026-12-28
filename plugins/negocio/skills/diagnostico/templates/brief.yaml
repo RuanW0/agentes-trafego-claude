@@ -1,0 +1,104 @@
+# Molde de negocio/brief.yaml (contrato 4.1). Dinheiro em reais com duas casas.
+# Campo sem resposta fica null; nunca invente. O que falta vira pergunta em pendencias.
+versao: 1
+gerado_por: negocio:diagnostico
+agente: negocio:estrategista
+gerado_em: AAAA-MM-DD
+caso_ficticio: false
+
+fonte:
+  ficha: negocio/ficha.yaml
+  ficha_sha256: "<sha256 de negocio/ficha.yaml>"
+
+negocio:
+  nome: null
+  slug: null
+  responsavel: null
+  cidade: null
+  uf: null
+  tipo_negocio: null            # infoproduto, servico-local-whatsapp, ecommerce, negocio-local-loja, b2b-lead, lancamento
+  tipo_negocio_motivo: null     # uma frase com as palavras da ficha
+  nicho: null
+  slug_nicho: null
+  regulado: []                  # cfm, cfo, oab, cfp, cfn, coffito, cfbm, cfmv, cff, anvisa, bets, financeiro, saude_outros, alcool, imoveis, vagas_emprego
+  responsavel_tecnico: null     # {nome, conselho, numero, uf, rqe} da ficha; obrigatório com cfm, cfo, cfp, cfn, coffito, cfbm, cfmv, cff, saude_outros ou oab. Sem resposta: null e a pendência
+  site: null
+  redes:
+    instagram: null
+    youtube: null
+    tiktok: null
+    outras: []
+  fuso: America/Sao_Paulo
+  moeda: BRL
+
+ofertas:
+  - id: null
+    nome: null
+    principal: true
+    formato: null
+    preco: null
+    parcelamento: null
+    checkout: null              # cakto, hotmart, kiwify, eduzz, ticto, braip, monetizze, greenn, shopify, nuvemshop, mercado_livre, shopee, pix_ou_link, loja_fisica, whatsapp, agenda, formulario, proposta, outro
+    funil: null                 # pagina, ponte_whatsapp, formulario, loja, agenda, visita, ligacao
+    tipo_negocio: null          # null herda negocio.tipo_negocio
+    pagina_url: null
+    garantia_dias: null
+    bonus: []
+    margem_contribuicao: null   # fração de 0 a 1
+
+local:
+  atende_no_local: null         # true ou false; em servico-local-whatsapp e negocio-local-loja, null só com a pendência da região
+  endereco_ou_bairro: null
+  raio_km: null
+
+publico:
+  descricao: null
+  idade_min: null
+  idade_max: null
+  regioes: [BR]
+
+diferenciais: []
+provas: []                      # {tipo, texto, url}
+concorrentes_conhecidos: []     # {nome, site_ou_perfil}
+
+historico:
+  ja_anunciou: null
+  conta_anuncios: null
+  pagamento: desconhecido       # pre_pago, pos_pago, desconhecido
+  pixel: null
+  capi: null
+  verba_media_mensal: null
+  cpa_medio: null
+  roas_medio: null
+  recompra_por_ano: null        # quantas compras por cliente num ano
+  observacoes: null
+
+perfil_extra:                   # contrato 4.1; os perfis do trafego-meta leem quando existe
+  lancamento: { captacao_inicio: null, abre_em: null, fecha_em: null, evento_em: null, meta_inscritos: null }
+  servico: { taxa_fechamento_percentual: null, tempo_resposta_horas: null, quem_responde: null }   # 2 de 10 vira 20
+  whatsapp_ligado_na_pagina: nao_sei   # sim, nao, nao_sei
+  b2b: { formulario_id: null }
+
+verba:
+  mensal_atual: null
+  meta_mensal: null
+
+objetivo:
+  tipo: nao_sei
+  valor: null
+
+unit_economics:                 # saída de: node fabrica.mjs contas
+  fator_imposto: 0.8785
+  oferta_base: null
+  cpa_break_even_caixa: null
+  cpa_break_even: null          # escala do Gerenciador (sem imposto)
+  cpa_teto: null                # 70% do cpa_break_even_caixa: dinheiro do bolso, com imposto. Na tela do Gerenciador: cpa_teto x 0,8785 (derivado, não grave)
+  roas_break_even_caixa: null
+  roas_break_even: null
+  orcamento_diario_max: null
+
+prontidao:
+  nota: 0
+  itens: []                     # {id, ok, peso, nota}; ids e pesos em referencia.md, seção 5
+
+pendencias: []

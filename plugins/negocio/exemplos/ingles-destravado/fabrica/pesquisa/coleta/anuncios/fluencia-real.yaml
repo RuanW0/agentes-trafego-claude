@@ -1,0 +1,191 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: fluencia-real
+anuncios:
+- id: '999100000000011'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: '999000000000102'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000011
+  data_inicio: '2026-04-07'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 210
+  variacoes: 6
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 58
+  texto_principal: Por que você estudou inglês por anos e ainda não fala? Assista à aula gratuita e conheça o Método dos 3 Ciclos.
+  titulo: 'Aula gratuita: Método dos 3 Ciclos'
+  descricao: ''
+  cta: Assistir agora
+  url_destino: https://fluenciareal.example/aula-gratuita
+  angulo: mecanismo
+  gancho: Por que você estudou inglês por anos e ainda não fala?
+  oferta: aula gratuita
+  prova: nenhuma
+  persona: adulto que estudou na escola
+  observacoes: tipo_gancho=pergunta;
+  coletado_em: '2026-11-03'
+- id: '999100000000012'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: '999000000000102'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000012
+  data_inicio: '2026-05-19'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 168
+  variacoes: 4
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 45
+  texto_principal: Fluência em 90 dias ou seu dinheiro de volta.
+  titulo: Fluência em 90 dias
+  descricao: Garantia de 30 dias
+  cta: Saiba mais
+  url_destino: https://fluenciareal.example/inscricao
+  angulo: desejo
+  gancho: Fluência em 90 dias ou seu dinheiro de volta
+  oferta: garantia de 30 dias
+  prova: nenhuma
+  persona: adulto com pressa
+  observacoes: 'tipo_gancho=afirmacao_forte; promessa de prazo; ver objeção #5'
+  coletado_em: '2026-11-03'
+- id: '999100000000013'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: '999000000000102'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000013
+  data_inicio: '2026-08-01'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 94
+  variacoes: 2
+  posicionamentos:
+  - instagram
+  formato: imagem
+  duracao_s: null
+  texto_principal: 'Ouvir, imitar e falar: o método que funciona até para quem tem vergonha.'
+  titulo: Método dos 3 Ciclos
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://fluenciareal.example/aula-gratuita
+  angulo: mecanismo
+  gancho: Ouvir, imitar e falar
+  oferta: ''
+  prova: nenhuma
+  persona: adulto com vergonha de falar
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+- id: '999100000000014'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: '999000000000102'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000014
+  data_inicio: '2026-09-25'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 39
+  variacoes: 1
+  posicionamentos:
+  - facebook
+  - instagram
+  formato: video
+  duracao_s: 30
+  texto_principal: '"Passei na entrevista em inglês depois de 4 meses." Veja a história completa.'
+  titulo: História de aluno
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://fluenciareal.example/historias
+  angulo: prova_social
+  gancho: Passei na entrevista em inglês depois de 4 meses
+  oferta: ''
+  prova: depoimento
+  persona: quem procura emprego
+  observacoes: tipo_gancho=depoimento;
+  coletado_em: '2026-11-03'
+- id: '999100000000015'
+  plataforma: meta
+  fonte: chrome
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: '999000000000102'
+  url_snapshot: https://www.facebook.com/ads/library/?id=999100000000015
+  data_inicio: '2026-10-15'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 19
+  variacoes: 1
+  posicionamentos:
+  - instagram
+  formato: carrossel
+  duracao_s: null
+  texto_principal: 'Inglês da escola x inglês do Método 3 Ciclos: veja a diferença.'
+  titulo: Escola x 3 Ciclos
+  descricao: ''
+  cta: Saiba mais
+  url_destino: https://fluenciareal.example/aula-gratuita
+  angulo: comparacao
+  gancho: Inglês da escola x inglês do Método 3 Ciclos
+  oferta: ''
+  prova: nenhuma
+  persona: adulto que estudou na escola
+  observacoes: tipo_gancho=afirmacao_forte;
+  coletado_em: '2026-11-03'
+- id: CR00000000000000000001
+  plataforma: google
+  fonte: google_transparency
+  concorrente: fluencia-real
+  pagina_nome: Método Fluência Real
+  pagina_id: ''
+  url_snapshot: https://adstransparency.google.com/advertiser/AR00000000000000000001/creative/CR00000000000000000001?region=BR
+  data_inicio: '2026-06-01'
+  data_fim: null
+  ativo: sim
+  dias_no_ar: 155
+  variacoes: 1
+  posicionamentos:
+  - google busca
+  formato: texto
+  duracao_s: null
+  texto_principal: Curso de Inglês Online | Fluência em 90 Dias | Aula Gratuita
+  titulo: Curso de Inglês Online
+  descricao: Método dos 3 Ciclos
+  cta: ''
+  url_destino: https://fluenciareal.example/aula-gratuita
+  angulo: desejo
+  gancho: Curso de Inglês Online | Fluência em 90 Dias
+  oferta: aula gratuita
+  prova: nenhuma
+  persona: quem busca curso de inglês
+  observacoes: tipo_gancho=afirmacao_forte; data_inicio é a primeira exibição mostrada
+  coletado_em: '2026-11-03'
+suspeitos: []
+fontes_consultadas:
+- url: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=999000000000102
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://adstransparency.google.com/?region=BR&domain=fluenciareal.example
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

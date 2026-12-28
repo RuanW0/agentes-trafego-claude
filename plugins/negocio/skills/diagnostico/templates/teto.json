@@ -1,0 +1,25 @@
+{
+  "versao": 1,
+  "caso_ficticio": false,
+  "unidade": "centavos",
+  "moeda": "BRL",
+  "cliente": "<negocio.slug>",
+  "conta": null,
+  "tipo_conta": "treino",
+  "prefixo": "TREINO-",
+  "orcamento_diario_max": 0,
+  "orcamento_total_max": 0,
+  "cpa_teto": 0,
+  "cpa_break_even": 0,
+  "fator_imposto": 0.8785,
+  "creditos": {
+    "higgsfield_max_lote": 0,
+    "higgsfield_max_mes": 0
+  },
+  "apify": {
+    "usd_centavos_max_execucao": 0,
+    "usd_centavos_max_mes": 0
+  },
+  "atualizado_em": "AAAA-MM-DD",
+  "confirmado_por_humano": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agencia",
+  "displayName": "Fábrica: agência",
+  "version": "0.3.0",
+  "description": "Ciclo completo da fábrica com pontos de decisão humanos, operação de vários clientes, proposta comercial e rotina diária de leitura. Precisa dos plugins negocio, criativos e trafego-meta.",
+  "author": {
+    "name": "RuanW0"
+  },
+  "repository": "https://github.com/RuanW0/agentes-trafego-claude",
+  "license": "LicenseRef-Uso-Gratuito-Sem-Revenda",
+  "keywords": ["trafego-pago", "agencia", "multi-cliente", "proposta"],
+  "dependencies": ["negocio", "criativos", "trafego-meta"]
+}

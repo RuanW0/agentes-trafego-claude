@@ -1,0 +1,128 @@
+# Caso fictício: Clínica Vértice. A clínica, a médica e o registro no conselho não existem.
+# Preço, margem e verba ficam em branco até o kit do módulo M16. Use só para treinar.
+versao: 1
+gerado_por: negocio:diagnostico
+agente: negocio:estrategista
+gerado_em: 2026-11-05
+caso_ficticio: true
+
+fonte:
+  ficha: negocio/ficha.yaml
+  ficha_sha256: "5e3b94c87c571f395f711e985605b9e7c5465cbe32abffc118f36d880957a618"
+
+negocio:
+  nome: Clínica Vértice
+  slug: clinica-vertice
+  responsavel: Marina Teles
+  cidade: Goiânia
+  uf: GO
+  tipo_negocio: servico-local-whatsapp
+  tipo_negocio_motivo: Atende com horário marcado na clínica, em Goiânia, e marca a consulta conversando no WhatsApp.
+  nicho: dermatologia
+  slug_nicho: dermatologia
+  regulado: [cfm]
+  responsavel_tecnico:
+    nome: Helena Prado (fictícia)
+    conselho: crm
+    numero: "00000"
+    uf: GO
+    rqe: "0000"
+  site: https://clinica-vertice.example
+  redes:
+    instagram: null
+    youtube: null
+    tiktok: null
+    outras: []
+  fuso: America/Sao_Paulo
+  moeda: BRL
+
+ofertas:
+  - id: consulta-dermatologica
+    nome: Consulta dermatológica
+    principal: true
+    formato: consulta presencial
+    preco: null
+    parcelamento: null
+    checkout: whatsapp
+    funil: ponte_whatsapp
+    tipo_negocio: null
+    pagina_url: null
+    garantia_dias: null
+    bonus: []
+    margem_contribuicao: null
+
+local:
+  atende_no_local: true
+  endereco_ou_bairro: Setor Bueno
+  raio_km: 8
+
+publico:
+  descricao: Adultos de 25 a 55 anos de Goiânia que querem cuidar de acne, manchas e pintas com dermatologista
+  idade_min: 25
+  idade_max: 55
+  regioes: [GO]
+
+diferenciais:
+  - consulta com dermatologista com título de especialista
+  - retorno em até 30 dias incluso
+provas:
+  - {tipo: numero, texto: "nota 4,8 em 120 avaliações no Google", url: null}
+concorrentes_conhecidos: []
+
+historico:
+  ja_anunciou: false
+  conta_anuncios: null
+  pagamento: desconhecido
+  pixel: null
+  capi: null
+  verba_media_mensal: null
+  cpa_medio: null
+  roas_medio: null
+  recompra_por_ano: 2
+  observacoes: null
+
+perfil_extra:
+  lancamento: {captacao_inicio: null, abre_em: null, fecha_em: null, evento_em: null, meta_inscritos: null}
+  servico: {taxa_fechamento_percentual: 30, tempo_resposta_horas: 2, quem_responde: secretária}
+  whatsapp_ligado_na_pagina: sim
+  b2b: {formulario_id: null}
+
+verba:
+  mensal_atual: null
+  meta_mensal: null
+
+objetivo:
+  tipo: agendamentos_mes
+  valor: null
+
+unit_economics:
+  fator_imposto: 0.8785
+  oferta_base: consulta-dermatologica
+  cpa_break_even_caixa: null
+  cpa_break_even: null
+  cpa_teto: null
+  roas_break_even_caixa: null
+  roas_break_even: null
+  orcamento_diario_max: null
+
+prontidao:
+  nota: 30
+  itens:
+    - {id: oferta_definida, ok: false, peso: 10, nota: "Falta dizer o preço da consulta."}
+    - {id: margem_conhecida, ok: false, peso: 15, nota: "Sem saber quanto sobra de cada consulta, não dá para saber quanto pagar por paciente."}
+    - {id: verba_cabe_no_teste, ok: false, peso: 15, nota: "Falta a verba mensal e a margem; sem elas, não dá para saber quantas conversas cabem no teste."}
+    - {id: destino_pronto, ok: false, peso: 10, nota: "O anúncio precisa levar para o WhatsApp da clínica: falta o link wa.me."}
+    - {id: atendimento_rapido, ok: false, peso: 10, nota: "A secretária responde em até 2 horas. Quem chama e espera mais de 1 hora costuma desistir."}
+    - {id: conta_anuncios, ok: false, peso: 10, nota: "Falta o número da conta de anúncios (começa com act_)."}
+    - {id: provas, ok: true, peso: 10, nota: "Nota 4,8 em 120 avaliações no Google."}
+    - {id: publico_descrito, ok: true, peso: 5, nota: "Público descrito em uma frase."}
+    - {id: diferenciais, ok: true, peso: 5, nota: "Dermatologista com título de especialista e retorno incluso."}
+    - {id: regulado_resolvido, ok: true, peso: 10, nota: "Medicina: anúncio segue as regras do CFM e leva o nome, o CRM e o RQE da responsável técnica."}
+
+pendencias:
+  - Qual é o preço da consulta? (o kit do módulo M16 vai trazer o número do caso)
+  - Quanto sobra de cada consulta depois dos custos, em % ou em reais? Sem a margem, o diagnóstico não calcula quanto pagar por paciente e o teto não sai.
+  - Quanto a clínica pode pagar à Meta por mês? Se não souber, o diagnóstico mostra o mínimo para o teste e o saldo para recarregar assim que tiver o preço e a margem.
+  - Qual é o link do WhatsApp da clínica (wa.me)?
+  - Qual é o número da conta de anúncios (act_)?
+  - Dá para responder o WhatsApp em até 1 hora no horário comercial?

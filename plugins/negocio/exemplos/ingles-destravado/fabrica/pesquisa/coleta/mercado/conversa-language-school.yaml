@@ -1,0 +1,64 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: conversa-language-school
+dados:
+  nome: Conversa Language School
+  tipo: indireto
+  site: https://conversaschool.example
+  instagram: '@conversaschool.recife'
+  pagina_meta_id: '999000000000105'
+  oferta_principal: Escola presencial de inglês em Recife, turmas de até 8 alunos, mensalidade
+  preco: 389.00
+  pagamento: boleto mensal
+  garantia: null
+  bonus:
+  - material didático incluso
+  mecanismo: '"Turmas pequenas com professor nativo"'
+  provas:
+  - nota 4,7 com 210 avaliações no Google
+  funil: ponte_whatsapp
+  anuncia_meta: sim
+  anuncios_ativos: 5
+  anuncio_mais_antigo_dias: 60
+  fontes:
+  - https://conversaschool.example
+  - https://maps.example/conversa-recife
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000105
+  confianca: media
+citacoes:
+- texto: Turma pequena faz diferença, a professora faz todo mundo falar.
+  fonte: google_avaliacoes
+  url: https://maps.example/conversa-recife
+  data: '2026-09-22'
+  contexto: avaliação 5 estrelas
+- texto: O horário não fecha com meu trabalho. Perdi metade das aulas do semestre.
+  fonte: google_avaliacoes
+  url: https://maps.example/conversa-recife
+  data: '2026-06-28'
+  contexto: avaliação 3 estrelas
+- texto: Com 38 anos eu tinha vergonha de estar numa sala com adolescente. Aqui a turma é de adulto.
+  fonte: google_avaliacoes
+  url: https://maps.example/conversa-recife
+  data: '2026-08-15'
+  contexto: avaliação 4 estrelas
+suspeitos: []
+fontes_consultadas:
+- url: https://conversaschool.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://maps.example/conversa-recife
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000105
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias:
+- Preço é mensalidade (R$ 389,00 por mês), não preço único.

@@ -1,0 +1,196 @@
+{
+  "versao": 1,
+  "gerado_por": "trafego-meta:piloto",
+  "caso_ficticio": true,
+  "cliente": "clinica-vertice",
+  "iniciado_em": "2026-11-05T15:00:00-03:00",
+  "atualizado_em": "2026-11-05T15:04:00-03:00",
+  "retomado_em": "2026-11-05T15:00:00-03:00",
+  "status": "aguardando_aluno",
+  "etapa_atual": "diagnostico",
+  "ficha_sha256": "5e3b94c87c571f395f711e985605b9e7c5465cbe32abffc118f36d880957a618",
+  "tipo_negocio": null,
+  "plano_hash": null,
+  "etapas": [
+    {
+      "ordem": 1,
+      "id": "diagnostico",
+      "skill": "negocio:diagnostico",
+      "agentes": [
+        "negocio:estrategista"
+      ],
+      "status": "aguardando_aluno",
+      "entradas": [
+        {
+          "arquivo": "negocio/ficha.yaml",
+          "sha256": "5e3b94c87c571f395f711e985605b9e7c5465cbe32abffc118f36d880957a618"
+        }
+      ],
+      "saidas": [],
+      "iniciada_em": "2026-11-05T15:00:05-03:00",
+      "concluida_em": null,
+      "resumo": "Ficha e brief prontos, com o tipo de negócio e a responsável técnica. Faltam o preço da consulta, quanto sobra de cada uma e a verba mensal.",
+      "pergunta": "Qual é o preço da consulta, quanto sobra de cada uma depois dos custos (em % ou em reais) e quanto a clínica pode pagar à Meta por mês?",
+      "erro": null
+    },
+    {
+      "ordem": 2,
+      "id": "perfil",
+      "skill": "trafego-meta:piloto",
+      "agentes": [],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 3,
+      "id": "pesquisa-mercado",
+      "skill": "negocio:pesquisa-mercado",
+      "agentes": [
+        "negocio:pesquisador-mercado",
+        "negocio:estrategista"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 4,
+      "id": "anuncios-concorrentes",
+      "skill": "negocio:anuncios-concorrentes",
+      "agentes": [
+        "negocio:pesquisador-mercado"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 5,
+      "id": "analise-criativos",
+      "skill": "criativos:analise-criativos",
+      "agentes": [
+        "criativos:diretor-criativo"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 6,
+      "id": "conceitos",
+      "skill": "criativos:conceitos",
+      "agentes": [
+        "criativos:diretor-criativo"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 7,
+      "id": "copy-anuncios",
+      "skill": "criativos:copy-anuncios",
+      "agentes": [
+        "criativos:copywriter"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 8,
+      "id": "roteiros",
+      "skill": "criativos:roteiros",
+      "agentes": [
+        "criativos:copywriter"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 9,
+      "id": "revisar-politica",
+      "skill": "criativos:revisar-politica",
+      "agentes": [
+        "criativos:revisor-compliance"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 10,
+      "id": "producao",
+      "skill": "criativos:producao",
+      "agentes": [
+        "criativos:diretor-criativo"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    },
+    {
+      "ordem": 11,
+      "id": "planejar-campanha",
+      "skill": "trafego-meta:planejar-campanha",
+      "agentes": [
+        "trafego-meta:media-buyer"
+      ],
+      "status": "pendente",
+      "entradas": [],
+      "saidas": [],
+      "iniciada_em": null,
+      "concluida_em": null,
+      "resumo": null,
+      "pergunta": null,
+      "erro": null
+    }
+  ]
+}

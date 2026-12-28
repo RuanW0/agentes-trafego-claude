@@ -1,0 +1,25 @@
+versao: 1
+gerado_por: trafego-meta:piloto
+gerado_em: 2026-11-03
+tipo_negocio: infoproduto
+versao_plugin: 0.1.0
+fonte: perfis/infoproduto.md
+objetivo: OUTCOME_SALES
+evento_otimizacao: PURCHASE
+destino: site
+criativos:
+  conceitos_por_teste: 3
+  variacoes_por_conceito: 2
+  tipos: [video, imagem]
+  proporcoes: [9x16, 4x5]
+  copies_aprovadas_min: 3
+  orientacoes:
+    - 'Cada conceito tem visual próprio e ângulo diferente de verdade (a01 a a05 de estrategia.md).'
+    - 'Pelo menos um vídeo 9x16 entre os conceitos quando houver; imagem 4x5 para o feed.'
+    - 'Dois anúncios que só trocam a cor do fundo, ou só o texto, contam como um para a Meta.'
+  obrigatorios: {}
+verba:
+  divisao:
+    - parte: teste
+      percentual: 100
+  minimo_diario_conjunto: 50.00

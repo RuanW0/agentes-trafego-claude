@@ -1,0 +1,12 @@
+{
+  "name": "negocio",
+  "displayName": "Fábrica: negócio",
+  "version": "0.3.0",
+  "description": "Ficha do negócio que você preenche uma vez, diagnóstico, contas de break-even com o imposto da Meta no Brasil, pesquisa de mercado a fundo (concorrentes, voz do cliente e anúncios ativos) e estratégia de posicionamento.",
+  "author": {
+    "name": "RuanW0"
+  },
+  "license": "LicenseRef-Uso-Gratuito-Sem-Revenda",
+  "repository": "https://github.com/RuanW0/agentes-trafego-claude",
+  "keywords": ["trafego-pago", "diagnostico", "pesquisa-de-mercado", "concorrentes", "meta-ads"]
+}

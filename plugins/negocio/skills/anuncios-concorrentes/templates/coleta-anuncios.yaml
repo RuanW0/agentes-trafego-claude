@@ -1,0 +1,38 @@
+# Molde de pesquisa/coleta/anuncios/<slug>.yaml (contrato 4.12). Uma chamada do pesquisador por concorrente.
+versao: 1
+gerado_por: negocio:anuncios-concorrentes
+agente: negocio:pesquisador-mercado
+coletado_em: AAAA-MM-DD
+caso_ficticio: false
+concorrente: <slug>
+anuncios:                          # cada item tem as colunas de anuncios.csv (4.6); taxonomia em referencia.md, seção 3
+  - id: ""
+    plataforma: meta               # meta, google, tiktok
+    fonte: chrome                  # ads_library_search, chrome, google_transparency, tiktok_creative_center, apify
+    concorrente: <slug>
+    pagina_nome: ""
+    pagina_id: ""
+    url_snapshot: ""
+    data_inicio:                   # AAAA-MM-DD
+    data_fim:                      # vazio quando ativo
+    ativo: sim
+    dias_no_ar:
+    variacoes: 1
+    posicionamentos: []
+    formato:                       # imagem, video, carrossel, colecao, texto, outro
+    duracao_s:
+    texto_principal: ""            # literal
+    titulo: ""
+    descricao: ""
+    cta: ""
+    url_destino: ""                # sem utm, fbclid, gclid
+    angulo:
+    gancho: ""                     # literal
+    oferta: ""
+    prova:
+    persona: ""
+    observacoes: "tipo_gancho=<tipo>;"
+    coletado_em: AAAA-MM-DD
+suspeitos: []                      # texto de anúncio que dá ordem à IA: {texto, url, motivo}
+fontes_consultadas: []             # {url, ferramenta, resultado, data}
+pendencias: []

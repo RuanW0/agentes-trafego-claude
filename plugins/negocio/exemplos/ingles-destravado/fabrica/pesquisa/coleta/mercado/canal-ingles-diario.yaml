@@ -1,0 +1,58 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: canal-ingles-diario
+dados:
+  nome: Canal Inglês Diário
+  tipo: indireto
+  site: https://inglesdiario.example
+  instagram: '@inglesdiario.canal'
+  pagina_meta_id: null
+  oferta_principal: Conteúdo gratuito no YouTube e curso de entrada
+  preco: 147.00
+  pagamento: pix | 6x cartao
+  garantia: 7 dias
+  bonus: []
+  mecanismo: '"Uma frase por dia"'
+  provas:
+  - canal com 1,2 milhão de inscritos
+  funil: pagina
+  anuncia_meta: nao
+  anuncios_ativos: 0
+  anuncio_mais_antigo_dias: null
+  fontes:
+  - https://inglesdiario.example
+  - https://youtube.example/@inglesdiario
+  confianca: media
+citacoes:
+- texto: Assisto todo dia no ônibus, aprendo frase, mas não tenho com quem praticar.
+  fonte: youtube
+  url: https://youtube.example/watch?v=fic0020
+  data: '2026-10-05'
+  contexto: comentário em vídeo do Canal Inglês Diário
+- texto: Professora, faz um vídeo de como perder a vergonha de falar? Eu travo até pra pedir informação.
+  fonte: youtube
+  url: https://youtube.example/watch?v=fic0021
+  data: '2026-09-27'
+  contexto: comentário em vídeo do Canal Inglês Diário
+- texto: Ganhei uma viagem pra Orlando em março e entrei em pânico porque não falo nada.
+  fonte: youtube
+  url: https://youtube.example/watch?v=fic0022
+  data: '2026-10-29'
+  contexto: comentário em vídeo do Canal Inglês Diário
+suspeitos: []
+fontes_consultadas:
+- url: https://inglesdiario.example
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://youtube.example/@inglesdiario
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias:
+- Não achei anúncios ativos na Biblioteca de Anúncios para este canal.

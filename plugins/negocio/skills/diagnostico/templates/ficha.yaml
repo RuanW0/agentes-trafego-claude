@@ -1,0 +1,102 @@
+# Ficha do seu negócio
+#
+# Você preenche esta ficha uma vez. Todo o resto (pesquisa, criativos e plano de campanha)
+# sai daqui. Pode deixar em branco o que não souber: o Claude pergunta depois.
+#
+# Como preencher:
+# - Escreva a resposta depois dos dois-pontos, na mesma linha. Exemplo:   nome: Clínica Sorriso
+# - Texto com dois-pontos ou com # no meio vai entre aspas:   o_que_vende: "Plano 2026: aulas ao vivo"
+# - Texto que começa com @ também vai entre aspas:   instagram: "@clinicasorriso"
+# - Dinheiro em reais, só o número, sem R$ e sem ponto de milhar:   497   ou   1997.50
+# - Onde aparece uma lista de opções no comentário, escolha uma e escreva igual.
+# - Não apague as linhas que começam com espaço; elas mostram de que bloco o campo faz parte.
+# - Nunca escreva senha, token ou código de acesso aqui.
+#
+# Quando terminar, salve o arquivo e digite no Claude Code:   /negocio:diagnostico
+
+versao: 1
+preenchida_por: aluno            # deixe assim
+preenchida_em:                   # data de hoje, no formato 2026-11-03
+caso_ficticio: false             # deixe false
+
+negocio:
+  nome:                          # nome do negócio, como o cliente conhece
+  o_que_vende:                   # 1 ou 2 frases: o que você vende e para quem
+  tipo:                          # curso_online, servico_com_agenda, loja_online, loja_fisica, venda_para_empresas, nao_sei
+  momento:                       # perpetuo (vende todo dia), lancamento (abre e fecha turma), nao_sei
+  responsavel:                   # seu nome (opcional)
+  cidade:                        # cidade onde fica o negócio
+  uf:                            # sigla do estado, duas letras: PE, SP, MG...
+  nicho_regulado: [nao_sei]      # entre colchetes, um ou mais: nenhum, nao_sei, medicina, odontologia, advocacia, psicologia, nutricao, fisioterapia, estetica_biomedicina, veterinaria, farmacia, outra_saude, remedio_cosmetico_suplemento, apostas, credito_investimento, bebida_alcoolica, imoveis, vagas_emprego
+  responsavel_tecnico:           # só em saúde, advocacia e imóveis: quem assina o anúncio (em imóveis, o corretor ou a imobiliária com CRECI). Em outro nicho, deixe em branco
+    nome:                        # nome completo do profissional responsável
+    conselho:                    # crm, cro, crp, crn, crefito, crbm, crmv, crf, oab, creci, outro
+    numero:                      # número do registro, entre aspas: "12345"
+    uf:                          # estado do registro, duas letras: GO
+    rqe:                         # só médico que cita especialidade no anúncio, entre aspas: "6789"
+  site:                          # endereço do site, se tiver: https://...
+  redes:
+    instagram:                   # perfil público da empresa, com o @ entre aspas: "@do_negocio"
+    youtube:                     # link do canal
+    tiktok:                      # com o @ entre aspas: "@do_negocio"
+    outras: []                   # outros links públicos, entre colchetes e separados por vírgula
+
+# Uma oferta por bloco. Copie o bloco inteiro (a partir do "- nome") se tiver mais de uma.
+ofertas:
+  - nome:                        # nome do produto ou serviço
+    principal: true              # true na oferta que você quer anunciar primeiro
+    formato:                     # ex.: curso gravado, consulta, mentoria, produto físico
+    preco:                       # preço cheio à vista, em reais: 497
+    parcelamento:                # ex.: 12x (opcional)
+    como_recebe:                 # cakto, hotmart, kiwify, eduzz, ticto, braip, monetizze, greenn, shopify, nuvemshop, mercado_livre, shopee, pix_ou_link, loja_fisica, whatsapp, agenda, formulario, proposta, outro
+    link:                        # link da página de venda, do checkout ou do WhatsApp
+    garantia_dias:               # dias de garantia, só o número: 7
+    bonus: []                    # o que vai junto, entre colchetes: [aula ao vivo, apostila]
+    margem_percentual:           # quanto sobra de cada venda, em %, depois de: taxa da plataforma, imposto da sua empresa, comissão de afiliado ou sócio, reembolsos e custo de entregar. Se não souber, deixe em branco que o Claude ajuda a calcular: 55
+    custo_por_venda:             # ou, se preferir: quanto custa entregar uma venda, em reais, já com taxas e imposto: 220
+
+local:
+  atende_no_local:               # sim se o cliente vai até você ou você vai até ele numa região; não se atende só online
+  endereco_ou_bairro:            # bairro ou ponto de referência que pode aparecer no anúncio
+  raio_km:                       # até quantos km de distância vale anunciar: 8
+
+publico:
+  quem_compra:                   # quem é o seu cliente, em palavras simples
+  idade_min:                     # idade mínima, só o número (opcional)
+  idade_max:                     # idade máxima (opcional)
+  regioes: [BR]                  # [BR] para o Brasil todo; ou estados: [PE, PB]
+
+diferenciais: []                 # por que comprar de você e não do concorrente: [atendimento no mesmo dia, 10 anos de experiência]
+provas: []                       # provas que você pode mostrar: [312 alunos formados, nota 4,9 no Google]
+concorrentes_conhecidos: []      # nomes ou sites entre colchetes e separados por vírgula; @ vai entre aspas: [Fala Já, "@aulaja"]
+
+vendas:                          # se você fecha a venda conversando (WhatsApp, agenda, orçamento, formulário)
+  de_10_conversas_quantas_fecham: # de cada 10 pessoas que chamam no WhatsApp ou pedem orçamento, quantas viram cliente? Só o número: 2
+  responde_em_horas:             # em quantas horas, no máximo, alguém responde quem chamou: 1
+  quem_responde:                 # você, secretária, vendedor, robô
+  whatsapp_ligado_na_pagina: nao_sei   # o WhatsApp Business está ligado à página do Facebook? sim, nao, nao_sei
+
+lancamento:                      # só se você abre e fecha turma
+  captacao_inicio:               # dia em que começa a juntar inscritos: 2026-11-10
+  evento:                        # dia da aula ao vivo ou do evento de abertura: 2026-11-20
+  carrinho_abre:                 # dia em que abre a venda: 2026-11-24
+  carrinho_fecha:                # dia em que fecha a venda: 2026-11-28
+  meta_inscritos:                # quantos inscritos quer juntar: 3000
+
+recompra_por_ano:                # quantas vezes, em média, o mesmo cliente compra de você num ano: 1
+
+anuncios:
+  ja_anunciou: nao_sei           # sim, nao, nao_sei
+  conta_anuncios:                # número da conta de anúncios, se souber: act_ seguido de números (aparece no Gerenciador de Anúncios)
+  pagamento: nao_sei             # pre_pago (Pix ou boleto antes), pos_pago (cartão depois), nao_sei
+  pixel_instalado: nao_sei       # sim, nao, nao_sei
+  verba_media_mensal:            # quanto gastou por mês, em média, nos últimos meses
+
+verba:
+  mensal:                        # quanto pode pagar à Meta por mês agora, em reais: 3000. Se não souber, deixe em branco: o diagnóstico mostra o mínimo para o teste e pergunta
+  origem:                        # deixe em branco; o diagnóstico escreve recomendada quando você aceitar a verba que ele propôs
+  quer_chegar_a:                 # quanto quer pagar por mês quando estiver dando certo
+
+objetivo:
+  tipo: nao_sei                  # vendas_mes, leads_mes, agendamentos_mes, visitas_mes, faturamento_mes, nao_sei
+  valor:                         # quantas vendas, leads ou agendamentos por mês (ou faturamento em reais)

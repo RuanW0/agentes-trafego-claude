@@ -1,0 +1,96 @@
+{
+  "description": "Plugin negocio: trava o que os agentes pesquisador-mercado e estrategista gravam, leem e abrem na web; pede a sua confirmação para gravar o teto, protege o registro de custos, nega subagente gravando em config/ e logs/ e, pelo terminal, curinga, atalho e cópia de pasta inteira nessas pastas; bloqueia no Chrome tudo que não é ler e navegar; só deixa o Apify rodar com cotação aprovada por você, teto e limite de itens; e, como reserva, nega tool da Meta chamada por agente deste plugin. As regras de escrita na Meta são do guarda de dinheiro do trafego-meta.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Read|Grep|Glob|WebFetch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/trava-agentes.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo o que o agente pode ler e gravar"
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-config.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo o teto, o registro de custos e as pastas config/ e logs/"
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__claude-in-chrome__",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-chrome.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo o uso do Chrome"
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__(.*apify.*__.+|.+__((call|run)[-_]actor|send-server-actor-request))$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-apify.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo a cotação e o teto do Apify"
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__.+__ads_",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-meta-reserva.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo que agente do negocio não usa a Meta"
+          }
+        ]
+      },
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/aprovacao-apify.mjs", "pre"],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/aprovacao-apify.mjs", "post"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

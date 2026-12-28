@@ -1,0 +1,101 @@
+# Ficha do seu negócio
+# Caso fictício: Inglês Destravado. A Renata Albuquerque e o negócio não existem; os números são do kit do curso.
+# Escreva a resposta depois dos dois-pontos. Deixe em branco o que não souber.
+# Dinheiro em reais, só o número: 497 ou 497.50 (sem R$).
+versao: 1
+preenchida_por: aluno            # aluno ou entrevista
+preenchida_em: 2026-11-03
+caso_ficticio: true
+
+negocio:
+  nome: Inglês Destravado
+  o_que_vende: Curso gravado de inglês para adultos que travam na hora de falar.
+  tipo: curso_online             # curso_online, servico_com_agenda, loja_online, loja_fisica, venda_para_empresas, nao_sei
+  momento: perpetuo              # perpetuo (vende todo dia), lancamento (abre e fecha turma), nao_sei
+  responsavel: Renata Albuquerque
+  cidade: Recife
+  uf: PE
+  nicho_regulado: [nenhum]       # nenhum, nao_sei, medicina, odontologia, advocacia, psicologia, nutricao, fisioterapia, estetica_biomedicina, veterinaria, farmacia, outra_saude, remedio_cosmetico_suplemento, apostas, credito_investimento, bebida_alcoolica, imoveis, vagas_emprego
+  responsavel_tecnico:           # só em saúde e advocacia: quem assina o anúncio
+    nome:
+    conselho:                    # crm, cro, crp, crn, crefito, crbm, crmv, crf, oab, outro
+    numero:                      # entre aspas: "12345"
+    uf:
+    rqe:                         # só médico que cita especialidade, entre aspas
+  site: https://ingles-destravado.example
+  redes:
+    instagram:
+    youtube:
+    tiktok:
+    outras: []
+
+ofertas:
+  - nome: Inglês Destravado
+    principal: true
+    formato: curso gravado
+    preco: 497
+    parcelamento: 12x
+    como_recebe: cakto           # cakto, hotmart, kiwify, eduzz, ticto, braip, monetizze, greenn, shopify, nuvemshop, mercado_livre, shopee, pix_ou_link, loja_fisica, whatsapp, agenda, formulario, proposta, outro
+    link: https://ingles-destravado.example/curso
+    garantia_dias: 7
+    bonus: [grupo de prática no WhatsApp]
+    margem_percentual: 55        # quanto sobra de cada venda, em %, depois de taxa da plataforma, imposto, comissão, reembolsos e custo de entregar
+    custo_por_venda:             # ou: quanto custa entregar uma venda, em reais
+  - nome: Destrava 90
+    principal: false
+    formato: mentoria
+    preco: 2970
+    parcelamento:
+    como_recebe: whatsapp
+    link:
+    garantia_dias:
+    bonus: []
+    margem_percentual:
+    custo_por_venda:
+
+local:
+  atende_no_local: false         # sim se o cliente vai até você ou você vai até ele numa região; não se atende só online
+  endereco_ou_bairro:
+  raio_km:
+
+publico:
+  quem_compra: Adultos de 25 a 45 anos que estudaram inglês na escola e travam para falar
+  idade_min: 25
+  idade_max: 45
+  regioes: [BR]
+
+diferenciais: [aula ao vivo de conversação toda semana, professora com 12 anos de sala de aula]
+provas: [312 alunos formados, nota 4,9 em 87 avaliações de alunos]
+concorrentes_conhecidos:         # nomes, sites ou @ entre colchetes, ou um por bloco assim:
+  - nome: Fala Já
+    site_ou_perfil: https://falaja.example
+
+vendas:                          # se você fecha a venda conversando (a mentoria, no WhatsApp)
+  de_10_conversas_quantas_fecham: # de cada 10 pessoas que chamam, quantas viram cliente
+  responde_em_horas:             # em quantas horas, no máximo, alguém responde
+  quem_responde:                 # você, secretária, vendedor, robô
+  whatsapp_ligado_na_pagina: nao_sei   # sim, nao, nao_sei
+
+lancamento:                      # só se você abre e fecha turma
+  captacao_inicio:
+  evento:
+  carrinho_abre:
+  carrinho_fecha:
+  meta_inscritos:
+
+recompra_por_ano:                # quantas vezes, em média, o mesmo cliente compra de você num ano
+
+anuncios:
+  ja_anunciou: sim               # sim, nao, nao_sei
+  conta_anuncios: act_000000000000000   # conta de treino fictícia
+  pagamento: pre_pago            # pre_pago, pos_pago, nao_sei
+  pixel_instalado: nao_sei       # sim, nao, nao_sei
+  verba_media_mensal: 9000
+
+verba:
+  mensal: 9000                   # quanto pode pagar à Meta por mês
+  quer_chegar_a: 30000           # quanto quer pagar por mês quando estiver dando certo
+
+objetivo:
+  tipo: vendas_mes               # vendas_mes, leads_mes, agendamentos_mes, visitas_mes, faturamento_mes, nao_sei
+  valor:

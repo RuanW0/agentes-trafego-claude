@@ -1,0 +1,25 @@
+{
+  "versao": 1,
+  "caso_ficticio": true,
+  "unidade": "centavos",
+  "moeda": "BRL",
+  "cliente": "ingles-destravado",
+  "conta": "act_000000000000000",
+  "tipo_conta": "treino",
+  "prefixo": "TREINO-",
+  "orcamento_diario_max": 26355,
+  "orcamento_total_max": 790650,
+  "cpa_teto": 19135,
+  "cpa_break_even": 24014,
+  "fator_imposto": 0.8785,
+  "creditos": {
+    "higgsfield_max_lote": 0,
+    "higgsfield_max_mes": 0
+  },
+  "apify": {
+    "usd_centavos_max_execucao": 0,
+    "usd_centavos_max_mes": 0
+  },
+  "atualizado_em": "2026-11-03",
+  "confirmado_por_humano": true
+}

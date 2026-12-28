@@ -1,0 +1,25 @@
+id,conceito,oferta,modelo_de,texto_principal,titulo,descricao,cta,headline_pagina,url_destino,chars_texto_principal,chars_titulo,chars_descricao,veredito,motivo_veredito,texto_substituto
+c01-v1,c01,curso,999100000000001,"Você entende tudo, mas na hora de responder dá branco?
+
+Eu também travava. Traduzia tudo na cabeça e, quando terminava, a conversa já tinha passado.
+
+No Inglês Destravado você treina a fala na aula ao vivo de conversação, toda semana. Curso gravado, R$ 497 ou 12x, com 7 dias de garantia.
+
+Toque em saiba mais.",Destrave seu inglês e fale sem medo,Curso gravado com a Renata,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,310,35,26,aprovado,,
+c01-v2,c01,curso,999100000000001,"Entende inglês, mas trava para falar? A aula ao vivo de toda semana treina a resposta. Toque em saiba mais.",Fale sem traduzir na cabeça,R$ 497 ou 12x,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,107,27,13,aprovado,,
+c02-v1,c02,curso,999100000000015,"Larguei quatro aplicativos de inglês. O que funcionou foi o contrário do que eles fazem.
+
+App ensina palavra solta, e curso gravado sozinho deixa você largar na segunda semana. Aqui tem aula ao vivo de conversação toda semana e grupo de prática no WhatsApp.
+
+Curso gravado, R$ 497 ou 12x, 7 dias de garantia.",Desta vez você termina o curso,Inglês Destravado,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,308,30,17,aprovado,,
+c02-v2,c02,curso,999100000000015,Já comprou curso de inglês e largou? Desta vez tem alguém do seu lado toda semana. Toque em saiba mais.,Fale inglês em 30 dias,Curso gravado,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,103,22,13,ajustar,Meta: práticas comerciais proibidas (alegação enganosa). Prazo de resultado que não dá para provar; a estratégia lista em O que não prometer.,titulo=Comece a falar inglês na primeira aula
+c03-v1,c03,curso,999100000000005,"""Eu tinha vergonha do meu sotaque. Hoje eu falo, com erro e tudo.""
+
+Depoimento de um aluno do Inglês Destravado, com autorização. A turma ao vivo é só de adultos.
+
+Curso gravado, R$ 497 ou 12x, 7 dias de garantia.",Perca a vergonha de falar inglês,"Nota 4,9 em 87 avaliações",LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,213,32,25,aprovado,,
+c03-v2,c03,curso,999100000000002,Medo de errar na frente dos outros? Aqui errar faz parte do treino. Toque em saiba mais.,"Errar faz parte. Travar, não.",312 alunos formados,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,88,29,19,aprovado,,
+c04-v1,c04,curso,999100000000011,"Você fica calado na reunião em inglês mesmo sabendo a resposta?
+
+Profissional que fala inglês ganha até R$ 5.000 a mais por mês. Comece hoje.",Inglês para crescer na carreira,Curso gravado,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,141,31,13,bloqueado,Meta: práticas comerciais proibidas (promessa de ganho de dinheiro). A ideia do texto depende do salário prometido.,
+c05-v1,c05,curso,999100000000011,Viagem marcada e você trava até para pedir informação? Treine as frases do aeroporto com o Inglês Destravado.,Viaje sem depender de ninguém,Curso gravado,LEARN_MORE,Destrave seu inglês e fale sem medo de errar,https://ingles-destravado.example/curso,109,29,13,aprovado,,

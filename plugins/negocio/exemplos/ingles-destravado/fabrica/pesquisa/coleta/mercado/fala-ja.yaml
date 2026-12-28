@@ -1,0 +1,70 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: fala-ja
+dados:
+  nome: Fala Já
+  tipo: direto
+  site: https://falaja.example
+  instagram: '@falaja.cursos'
+  pagina_meta_id: '999000000000101'
+  oferta_principal: Curso online de conversação em inglês com app e comunidade
+  preco: 397.00
+  pagamento: pix | 12x cartao
+  garantia: 7 dias
+  bonus:
+  - app de exercícios
+  - comunidade no Telegram
+  mecanismo: '"Converse desde a primeira aula com o método Fala Primeiro"'
+  provas:
+  - mais de 40 mil alunos (dado do site)
+  - depoimentos em vídeo
+  funil: pagina
+  anuncia_meta: sim
+  anuncios_ativos: 23
+  anuncio_mais_antigo_dias: 142
+  fontes:
+  - https://falaja.example/curso
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000101
+  - https://reclame-aqui.example/fala-ja
+  confianca: alta
+citacoes:
+- texto: Paguei achando que ia ter conversa de verdade, mas é só app e vídeo. Na hora de falar com alguém continuo travando.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/fala-ja/reclamacao-0001
+  data: '2026-08-12'
+  contexto: reclamação sobre Fala Já
+- texto: Cancelei dentro dos 7 dias e até agora nada do reembolso.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/fala-ja/reclamacao-0002
+  data: '2026-09-03'
+  contexto: reclamação sobre Fala Já
+- texto: Gostei das aulas, mas a comunidade é parada, ninguém responde.
+  fonte: instagram
+  url: https://instagram.example/p/fic0003
+  data: '2026-10-02'
+  contexto: comentário em post do Fala Já
+- texto: Eu entendo tudo que o professor fala, mas na hora de responder dá branco.
+  fonte: instagram
+  url: https://instagram.example/p/fic0004
+  data: '2026-10-20'
+  contexto: comentário em post do Fala Já
+suspeitos: []
+fontes_consultadas:
+- url: https://falaja.example/curso
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000101
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://reclame-aqui.example/fala-ja
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

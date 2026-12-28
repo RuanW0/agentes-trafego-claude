@@ -1,0 +1,32 @@
+{
+  "description": "Guarda do modo agência: guarda só o cliente ativo; as regras de dinheiro na Meta são do guarda do trafego-meta. Nas tools de escrita da Meta, no modo agência, nega quando falta o cliente ativo, quando o teto é de outro cliente ou quando é a conta do exemplo; no resto, sai calado. Em fabrica/config/cliente-ativo.json, nega gravação de subagente e conteúdo inválido e pede confirmação nas outras gravações (nega em modo sem confirmação).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.+__ads_(create|update|activate|delete|boost)_",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-agencia.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo o cliente ativo"
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-agencia.mjs"],
+            "timeout": 10,
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ]
+  }
+}

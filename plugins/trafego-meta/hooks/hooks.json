@@ -1,0 +1,33 @@
+{
+  "description": "Guarda de escrita do Meta Ads MCP, único dono das regras de dinheiro na Meta: nega ativar, apagar, mudar orçamento, público personalizado ou semelhante, Pixel, catálogo, tool desconhecida, criar fora do plano aprovado e orçamento acima do teto; pede a sua confirmação em cada criação, com o cliente e a conta. Sai calado nas leituras e nas tools do Higgsfield. Registra cada escrita em fabrica/logs/acoes.jsonl. Guarda de arquivos: nega escrita no log do guarda.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.+__ads_",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-meta.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo a regra de dinheiro"
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-arquivos.mjs"],
+            "timeout": 10,
+            "onFailure": "continue",
+            "statusMessage": "Conferindo o log do guarda"
+          }
+        ]
+      }
+    ]
+  }
+}

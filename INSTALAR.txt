@@ -1,0 +1,57 @@
+Agentes de tráfego para o Claude, versão 0.3.0
+
+Esta pasta é o pacote. Não trabalhe dentro dela: crie a pasta do seu projeto em outro lugar.
+
+ANTES: precisa ter instalado
+  - Node.js, versão LTS (nodejs.org). No terminal, node --version mostra um número que começa com v.
+  - Claude Code 2.1.295 ou mais novo. No terminal, claude --version mostra o número.
+  - Só no Windows: Git for Windows (git-scm.com). No terminal, git --version mostra o número.
+  Como instalar cada um: MANUAL.md, seção "Instalação passo a passo", passos 1 a 3.
+
+O terminal: no Mac, aperte Command e espaço, digite Terminal e aperte Enter.
+No Windows, abra o menu Iniciar, digite PowerShell e aperte Enter.
+
+JEITO 1, pelo GitHub (o mais curto)
+
+1. No terminal, cole e aperte Enter:
+     claude plugin marketplace add RuanW0/agentes-trafego-claude
+   Deu certo quando aparecer "Successfully added marketplace: fabrica-trafego-ia".
+
+2. No mesmo terminal, cole e aperte Enter:
+     claude plugin install agencia@fabrica-trafego-ia
+   Ele instala os quatro plugins. Deu certo quando aparecer "Successfully installed plugin".
+
+JEITO 2, pela pasta baixada (se o jeito 1 der erro)
+
+1. Ponha esta pasta em Documentos. Ela tem INSTALAR.txt e plugins logo de cara.
+   Depois do passo 2, não mova nem renomeie esta pasta. O Claude Code lê os plugins dela.
+
+2. No terminal, digite claude plugin marketplace add e um espaço. Não aperte Enter ainda.
+   Mac:     arraste esta pasta para a janela do terminal.
+   Windows: no Explorador, clique com o botão direito na pasta, em "Copiar como caminho",
+            e cole no terminal com Ctrl+V. No Windows 10, segure Shift enquanto clica.
+   Aperte Enter.
+   Deu certo quando aparecer "Successfully added marketplace: fabrica-trafego-ia".
+
+3. No mesmo terminal, cole e aperte Enter:
+     claude plugin install agencia@fabrica-trafego-ia
+
+DEPOIS, nos dois jeitos
+
+4. Crie a pasta do SEU projeto direto em Documentos, por exemplo teste-agentes.
+   Nunca use esta pasta do pacote nem uma pasta dentro dela.
+
+5. No terminal, digite cd e um espaço, arraste a pasta do projeto para a janela e aperte Enter.
+   Digite claude e aperte Enter.
+
+6. Na caixa de mensagem do Claude Code, digite /negocio:comecar exemplo e aperte Enter.
+   Depois digite /trafego-meta:relatorio exemplo e aperte Enter.
+   Deu certo quando sair um relatório do caso de treino. Nada vai para a Meta e nada é pago.
+
+VERSÃO NOVA
+  Jeito 1: no terminal, claude plugin marketplace update fabrica-trafego-ia
+           e depois claude plugin update agencia@fabrica-trafego-ia
+  Jeito 2: feche o Claude Code, apague esta pasta inteira, baixe a nova e ponha no mesmo lugar,
+           com o mesmo nome.
+
+O manual completo está em MANUAL.md.

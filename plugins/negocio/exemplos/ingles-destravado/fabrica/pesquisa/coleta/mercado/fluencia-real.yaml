@@ -1,0 +1,70 @@
+# Caso fictício: Inglês Destravado. A Renata, os concorrentes e os clientes citados não existem.
+# Links em domínio .example (reservado, não abre). Use só para treinar.
+versao: 1
+gerado_por: negocio:pesquisa-mercado
+agente: negocio:pesquisador-mercado
+coletado_em: '2026-11-03'
+caso_ficticio: true
+concorrente: fluencia-real
+dados:
+  nome: Método Fluência Real
+  tipo: direto
+  site: https://fluenciareal.example
+  instagram: '@metodofluenciareal'
+  pagina_meta_id: '999000000000102'
+  oferta_principal: Curso gravado com aula gratuita de entrada (VSL) e aulas ao vivo mensais
+  preco: 997.00
+  pagamento: pix | 12x cartao
+  garantia: 30 dias
+  bonus:
+  - aulas ao vivo mensais
+  - e-book de phrasal verbs
+  mecanismo: '"Método dos 3 Ciclos: ouvir, imitar e falar"'
+  provas:
+  - depoimentos de alunos em vídeo
+  - promessa de fluência em 90 dias
+  funil: pagina
+  anuncia_meta: sim
+  anuncios_ativos: 41
+  anuncio_mais_antigo_dias: 210
+  fontes:
+  - https://fluenciareal.example/aula-gratuita
+  - https://www.facebook.com/ads/library/?view_all_page_id=999000000000102
+  - https://reclame-aqui.example/fluencia-real
+  confianca: alta
+citacoes:
+- texto: O vídeo de vendas promete fluência em 90 dias. Fiz os 3 ciclos e continuo sem conseguir falar numa reunião.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/fluencia-real/reclamacao-0005
+  data: '2026-07-21'
+  contexto: reclamação sobre Método Fluência Real
+- texto: Comprei no impulso depois da aula gratuita. Faltou alguém pra corrigir minha pronúncia.
+  fonte: reclame_aqui
+  url: https://reclame-aqui.example/fluencia-real/reclamacao-0006
+  data: '2026-05-30'
+  contexto: reclamação sobre Método Fluência Real
+- texto: Esse método de imitar funcionou pra mim no listening, mas falar ainda me dá vergonha.
+  fonte: youtube
+  url: https://youtube.example/watch?v=fic0007
+  data: '2026-09-14'
+  contexto: comentário em vídeo do Método Fluência Real
+- texto: Já é o quarto curso que eu compro. O problema não é o curso, sou eu que largo na segunda semana.
+  fonte: youtube
+  url: https://youtube.example/watch?v=fic0008
+  data: '2026-08-02'
+  contexto: comentário em vídeo do Método Fluência Real
+suspeitos: []
+fontes_consultadas:
+- url: https://fluenciareal.example/aula-gratuita
+  ferramenta: webfetch
+  resultado: ok
+  data: '2026-11-03'
+- url: https://www.facebook.com/ads/library/?view_all_page_id=999000000000102
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+- url: https://reclame-aqui.example/fluencia-real
+  ferramenta: chrome
+  resultado: ok
+  data: '2026-11-03'
+pendencias: []

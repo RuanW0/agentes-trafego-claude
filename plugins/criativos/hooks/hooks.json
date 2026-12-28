@@ -1,0 +1,56 @@
+{
+  "description": "Plugin criativos, só no próprio território (contratos 6.1): guarda de créditos em toda tool do Higgsfield (cotação com hash, sim do aluno, teto de lote e de mês; nega conta, publicação e segredo; nega geração paga em subagente e nos modos bypassPermissions, auto e dontAsk), aprovação do lote só pela resposta do aluno no AskUserQuestion e trava de escrita dos agentes criativos:* e de logs/guarda-higgsfield.jsonl. Config, custos e logs/acoes.jsonl têm outro dono (negocio e trafego-meta).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.*[Hh][Ii][Gg][Gg][Ss][Ff][Ii][Ee][Ll][Dd].*__",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-creditos.mjs"],
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Conferindo o teto de créditos"
+          }
+        ]
+      },
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/aprovacao-lote.mjs", "pre"],
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guarda-escrita.mjs"],
+            "timeout": 10,
+            "statusMessage": "Conferindo onde o agente pode gravar"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/aprovacao-lote.mjs", "post"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
