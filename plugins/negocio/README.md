@@ -4,7 +4,7 @@ Primeiro plugin dos agentes de tráfego para o Claude. Ele transforma o que voc�
 
 Para quem: gestores de tráfego, donos de negócio e agências, mesmo sem experiência com terminal.
 
-Versão 0.3.0.
+Versão 0.4.0.
 
 ## O que ele faz
 

@@ -2,7 +2,7 @@
 
 Gestor de tráfego joga em todas as posições: pesquisa, criativo, subida, relatório, cliente. Aqui cada posição tem um agente.
 
-## Os 8 que vêm neste pacote
+## Os 12 que vêm neste pacote
 
 Eles entram em campo quando você chama. Você pede, eles fazem, você confere.
 
@@ -14,31 +14,28 @@ Eles entram em campo quando você chama. Você pede, eles fazem, você confere.
 | Meia | Copywriter | escreve texto, título, descrição e roteiro de vídeo | `/criativos:copy-anuncios` |
 | Zagueiro | Revisor de compliance | confere cada peça contra as regras da Meta e do nicho | `/criativos:revisar-politica` |
 | Atacante | Media buyer | monta o plano da campanha: conjuntos, criativos, anúncios e divisão de verba, tudo pausado | `/trafego-meta:planejar-campanha` |
+| Árbitro de vídeo | Conferente | confere se a campanha criada é a que você aprovou, campo por campo | `/trafego-meta:conferir-campanha` |
 | Analista de desempenho | Analista | lê os resultados e decide por anúncio: matar, variar, manter ou escalar | `/trafego-meta:relatorio` |
+| Goleiro | Vigia | olha a conta e avisa de pagamento recusado, conta desativada e anúncio reprovado | `/trafego-meta:vigiar-conta` |
+| Porteiro | Recepcionista | pega a mensagem do cliente que você cola e transforma em tarefa | `/agencia:pedido-cliente` |
+| Assessor | Atendente | escreve a resposta pronta para você mandar ao cliente | `/agencia:resposta-cliente` |
 | Capitão | Orquestrador | organiza a fila dos clientes e diz o que fazer hoje em cada um | `/agencia:ciclo` |
 
-## Os 4 que completam os doze
+## O que muda na equipe com painel
 
-Eles não vêm neste pacote. Fazem parte da equipe com painel.
-
-| posição | agente | o que faz |
-|---|---|---|
-| Árbitro de vídeo | Conferente | confere se a campanha criada é a que foi aprovada, campo por campo |
-| Porteiro | Recepcionista | lê o pedido do cliente no grupo e transforma em tarefa |
-| Assessor | Atendente | escreve a resposta pronta para você mandar ao cliente |
-| Goleiro | Vigia | avisa de pagamento recusado, conta desativada e anúncio reprovado |
-
-## A diferença
+Os doze são os mesmos. O que muda é quem dá a partida.
 
 | | este pacote | equipe com painel |
 |---|---|---|
 | Quando trabalham | quando você pede | no horário deles, sem você pedir |
+| Pedido do cliente | você cola a mensagem na conversa | eles leem o grupo do cliente |
+| Problema na conta | você pede para olhar | o aviso chega no seu WhatsApp |
 | Onde você acompanha | na conversa com o Claude | no painel e no WhatsApp |
 | Quem liga campanha e mexe em verba | você | você |
 
 A equipe com painel eu mostro no grupo de WhatsApp.
 
-## Jogar com os 8 hoje
+## Jogar com os 12 hoje
 
 1. **Instale** pelo [README](../README.md).
 2. **Crie a pasta da agência** em Documentos, por exemplo `minha-agencia`, e abra o Claude Code nela.

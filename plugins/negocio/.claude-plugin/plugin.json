@@ -1,7 +1,7 @@
 {
   "name": "negocio",
   "displayName": "Fábrica: negócio",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Ficha do negócio que você preenche uma vez, diagnóstico, contas de break-even com o imposto da Meta no Brasil, pesquisa de mercado a fundo (concorrentes, voz do cliente e anúncios ativos) e estratégia de posicionamento.",
   "author": {
     "name": "RuanW0"

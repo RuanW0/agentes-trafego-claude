@@ -1,0 +1,159 @@
+{
+  "versao": 1,
+  "caso_ficticio": true,
+  "nota": "Leitura inventada para o caso de treino Inglês Destravado. Nenhuma conta foi lida. Traz uma diferença de propósito: o orçamento diário da campanha está em R$ 300,00 na conta e em R$ 263,55 no plano.",
+  "lido_em": "2026-11-03T12:30:00-03:00",
+  "conta": "act_000000000000000",
+  "unidade": "centavos",
+  "objetos": [
+    {
+      "ref": "camp-1",
+      "tipo": "campaign",
+      "id": "120200000000000000",
+      "name": "TREINO-2026-11-03_ingles-destravado_vendas_v1",
+      "status": "PAUSED",
+      "objective": "OUTCOME_SALES",
+      "daily_budget": 30000,
+      "spend_cap": 790650,
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "special_ad_categories": [
+        "NONE"
+      ]
+    },
+    {
+      "ref": "conj-1",
+      "tipo": "adset",
+      "id": "120200000000000001",
+      "name": "TREINO-2026-11-03_ingles-destravado_advantage-br_v1",
+      "status": "PAUSED",
+      "campaign_id": "120200000000000000",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "billing_event": "IMPRESSIONS",
+      "promoted_object": {
+        "pixel_id": "000000000000001",
+        "custom_event_type": "PURCHASE"
+      },
+      "targeting": {
+        "geo_locations": {
+          "countries": [
+            "BR"
+          ]
+        },
+        "targeting_automation": {
+          "advantage_audience": 1
+        }
+      }
+    },
+    {
+      "ref": "cria-1",
+      "tipo": "creative",
+      "id": "120200000000000002",
+      "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+      "message": "Você entende tudo, mas na hora de responder dá branco?\n\nEu também travava. Traduzia tudo na cabeça e, quando terminava, a conversa já tinha passado.\n\nNo Inglês Destravado você treina a fala na aula ao vivo de conversação, toda semana. Curso gravado, R$ 497 ou 12x, com 7 dias de garantia.\n\nToque em saiba mais.",
+      "title": "Destrave seu inglês e fale sem medo",
+      "link": "https://ingles-destravado.example/curso",
+      "call_to_action_type": "LEARN_MORE",
+      "page_id": "000000000000002",
+      "link_description": "Curso gravado com a Renata",
+      "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+    },
+    {
+      "ref": "cria-2",
+      "tipo": "creative",
+      "id": "120200000000000003",
+      "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+      "message": "Larguei quatro aplicativos de inglês. O que funcionou foi o contrário do que eles fazem.\n\nApp ensina palavra solta, e curso gravado sozinho deixa você largar na segunda semana. Aqui tem aula ao vivo de conversação toda semana e grupo de prática no WhatsApp.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+      "title": "Desta vez você termina o curso",
+      "link": "https://ingles-destravado.example/curso",
+      "call_to_action_type": "LEARN_MORE",
+      "page_id": "000000000000002",
+      "link_description": "Inglês Destravado",
+      "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+    },
+    {
+      "ref": "cria-3",
+      "tipo": "creative",
+      "id": "120200000000000004",
+      "name": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+      "message": "\"Eu tinha vergonha do meu sotaque. Hoje eu falo, com erro e tudo.\"\n\nDepoimento de um aluno do Inglês Destravado, com autorização. A turma ao vivo é só de adultos.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+      "title": "Perca a vergonha de falar inglês",
+      "link": "https://ingles-destravado.example/curso",
+      "call_to_action_type": "LEARN_MORE",
+      "page_id": "000000000000002",
+      "link_description": "Nota 4,9 em 87 avaliações",
+      "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+    },
+    {
+      "ref": "cria-4",
+      "tipo": "creative",
+      "id": "120200000000000008",
+      "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+      "message": "Você entende tudo, mas na hora de responder dá branco?\n\nEu também travava. Traduzia tudo na cabeça e, quando terminava, a conversa já tinha passado.\n\nNo Inglês Destravado você treina a fala na aula ao vivo de conversação, toda semana. Curso gravado, R$ 497 ou 12x, com 7 dias de garantia.\n\nToque em saiba mais.",
+      "title": "Destrave seu inglês e fale sem medo",
+      "link": "https://ingles-destravado.example/curso",
+      "call_to_action_type": "LEARN_MORE",
+      "page_id": "000000000000002",
+      "link_description": "Curso gravado com a Renata",
+      "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+    },
+    {
+      "ref": "cria-5",
+      "tipo": "creative",
+      "id": "120200000000000009",
+      "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+      "message": "Larguei quatro aplicativos de inglês. O que funcionou foi o contrário do que eles fazem.\n\nApp ensina palavra solta, e curso gravado sozinho deixa você largar na segunda semana. Aqui tem aula ao vivo de conversação toda semana e grupo de prática no WhatsApp.\n\nCurso gravado, R$ 497 ou 12x, 7 dias de garantia.",
+      "title": "Desta vez você termina o curso",
+      "link": "https://ingles-destravado.example/curso",
+      "call_to_action_type": "LEARN_MORE",
+      "page_id": "000000000000002",
+      "link_description": "Inglês Destravado",
+      "url_tags": "utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&sck={{ad.name}}"
+    },
+    {
+      "ref": "anun-1",
+      "tipo": "ad",
+      "id": "120200000000000005",
+      "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+      "status": "PAUSED",
+      "adset_id": "120200000000000001",
+      "creative_id": "120200000000000002"
+    },
+    {
+      "ref": "anun-2",
+      "tipo": "ad",
+      "id": "120200000000000006",
+      "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+      "status": "PAUSED",
+      "adset_id": "120200000000000001",
+      "creative_id": "120200000000000003"
+    },
+    {
+      "ref": "anun-3",
+      "tipo": "ad",
+      "id": "120200000000000007",
+      "name": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+      "status": "PAUSED",
+      "adset_id": "120200000000000001",
+      "creative_id": "120200000000000004"
+    },
+    {
+      "ref": "anun-4",
+      "tipo": "ad",
+      "id": "120200000000000010",
+      "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_4x5_v1",
+      "status": "PAUSED",
+      "adset_id": "120200000000000001",
+      "creative_id": "120200000000000008"
+    },
+    {
+      "ref": "anun-5",
+      "tipo": "ad",
+      "id": "120200000000000011",
+      "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_4x5_v1",
+      "status": "PAUSED",
+      "adset_id": "120200000000000001",
+      "creative_id": "120200000000000009"
+    }
+  ],
+  "fora_do_registro": []
+}

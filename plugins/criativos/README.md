@@ -4,7 +4,7 @@ Segundo plugin dos agentes de tráfego para o Claude. Ele pega a pesquisa do seu
 
 Para quem: gestores de tráfego, donos de negócio e agências. Funciona para infoproduto, clínica, serviço local, loja e agência.
 
-Versão 0.3.0.
+Versão 0.4.0.
 
 ## Como instalar
 

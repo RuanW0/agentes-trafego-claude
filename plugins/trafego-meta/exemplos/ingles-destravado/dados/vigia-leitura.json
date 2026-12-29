@@ -1,0 +1,31 @@
+{
+  "versao": 1,
+  "caso_ficticio": true,
+  "nota": "Leitura inventada para o caso de treino Inglês Destravado. Nenhuma conta foi lida.",
+  "lido_em": "2026-11-07T08:10:00-03:00",
+  "conta": {
+    "id": "act_000000000000000",
+    "name": "Inglês Destravado (treino)",
+    "account_status": 9,
+    "disable_reason": 0,
+    "currency": "BRL"
+  },
+  "anuncios": [
+    {
+      "id": "120230000000000101",
+      "name": "TREINO-2026-11-03_ingles-destravado_professora-recife_erro-comum_9x16_v1",
+      "effective_status": "ACTIVE"
+    },
+    {
+      "id": "120230000000000102",
+      "name": "TREINO-2026-11-03_ingles-destravado_metodo-destrava_comparacao_9x16_v1",
+      "effective_status": "DISAPPROVED",
+      "motivo": "Promessa de resultado em prazo: o texto diz fluência em 30 dias."
+    },
+    {
+      "id": "120230000000000103",
+      "name": "TREINO-2026-11-03_ingles-destravado_aluno-real_prova-social_4x5_v1",
+      "effective_status": "PENDING_REVIEW"
+    }
+  ]
+}

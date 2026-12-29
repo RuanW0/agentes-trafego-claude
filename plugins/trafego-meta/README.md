@@ -6,7 +6,7 @@ Com o piloto automático, você preenche a ficha do negócio uma vez e o Claude 
 
 Para quem: gestores de tráfego e donos de negócio. Com vários clientes, o plugin `agencia` usa este plugin para vários clientes.
 
-Versão 0.3.0. Precisa dos plugins `negocio` e `criativos`, que entram juntos na instalação.
+Versão 0.4.0. Precisa dos plugins `negocio` e `criativos`, que entram juntos na instalação.
 
 ## Como instalar
 
@@ -63,6 +63,8 @@ Se os quatro passos funcionaram, o plugin está pronto. O próximo passo com o s
 | `/trafego-meta:piloto` | roda a cadeia inteira a partir da ficha e para no plano pronto; retoma de onde parou. Na etapa 10, monta e revisa uma imagem (4x5 e 9x16) para cada conceito do primeiro teste; o plano sai com um anúncio de imagem por conceito mesmo sem os vídeos gravados | "preenchi a ficha, pode rodar tudo" |
 | `/trafego-meta:planejar-campanha` | plano com estrutura do seu tipo de negócio, orçamento dentro do teto, nomes no padrão e hash | "monta o plano da campanha do curso" |
 | `/trafego-meta:aplicar-campanha` | confere o hash e cria tudo pausado; só você digita | "/trafego-meta:aplicar-campanha" |
+| `/trafego-meta:conferir-campanha` | compara a campanha criada com o plano aprovado, campo por campo, só lendo; grava `trafego/conferencia.md` | "subiu certo? confere antes de eu ligar" |
+| `/trafego-meta:vigiar-conta` | olha a conta agora, só lendo, e avisa de pagamento recusado, conta desativada e anúncio reprovado; grava `trafego/vigia/AAAA-MM-DD.md`. Olha quando você pede, não fica vigiando | "tem alguma coisa travando a minha conta?" |
 | `/trafego-meta:relatorio` | leitura diária ou semanal, CPA real com imposto e decisão por anúncio; no modo agência, `cliente <slug>` lê um cliente sem trocar o cliente ativo | "como foi a campanha ontem?" |
 | `/trafego-meta:parar-tudo` | pausa tudo pelo prefixo, com confirmação; só você digita | "/trafego-meta:parar-tudo" |
 | `/trafego-meta:gerenciador` | curso do Gerenciador de Anúncios em 6 aulas e o passo a passo de cada gesto seu (`ativar`, `limite`, `regra`, `pausar`, `midia`, `csv`, `ids`, `categoria`); só explica | "nunca criei campanha", "como eu ativo?" |
@@ -75,8 +77,10 @@ Se os quatro passos funcionaram, o plugin está pronto. O próximo passo com o s
 |---|---|---|---|
 | `trafego-meta:media-buyer` | propõe campanha, conjuntos, anúncios e divisão de verba | Opus | só leitura de arquivos |
 | `trafego-meta:analista` | decide matar, variar, manter ou escalar por anúncio | Opus | só leitura de arquivos |
+| `trafego-meta:conferente` | compara o plano aprovado com o que foi criado, campo por campo | Sonnet | só leitura de arquivos |
+| `trafego-meta:vigia` | transforma a leitura da conta em alertas, com onde você resolve cada um | Sonnet | só leitura de arquivos |
 
-Nenhum agente tem acesso às tools de escrita da Meta. As skills usam Sonnet; os dois agentes usam Opus porque decidem sobre dinheiro.
+Nenhum agente tem acesso às tools de escrita da Meta. As skills usam Sonnet. O media buyer e o analista usam Opus porque decidem sobre dinheiro; o conferente e o vigia só comparam e avisam, e usam Sonnet.
 
 ## Perfis de negócio
 
@@ -144,6 +148,8 @@ Na pasta `fabrica/` do seu projeto (formato completo em `docs/contratos.md` do r
 | `trafego/auditoria.md` | auditoria-conta |
 | `trafego/plano.json`, `trafego/plano.md` | planejar-campanha |
 | `trafego/insights/AAAA-MM-DD.json`, `trafego/relatorios/` | relatorio (e auditoria-conta, quando lê CSV) |
+| `trafego/conferencia.md` | conferir-campanha |
+| `trafego/vigia/AAAA-MM-DD.md` | vigiar-conta |
 | `logs/objetos.jsonl` | aplicar-campanha |
 | `logs/acoes.jsonl` | só o guarda de dinheiro (o guarda de arquivos nega qualquer outra escrita) |
 | `logs/custos.jsonl` | toda skill que chama agente |

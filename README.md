@@ -1,10 +1,10 @@
 # Agentes de tráfego para o Claude
 
-Oito agentes de tráfego pago que você pluga no seu Claude Code. É de graça.
+Doze agentes de tráfego pago que você pluga no seu Claude Code. É de graça.
 
 Você pede em português. Eles leem a sua conta da Meta, montam o relatório no seu padrão, escrevem os criativos e preparam a campanha, sempre pausada. Quem liga campanha e mexe em verba é você.
 
-Versão 0.3.0. O manual inteiro está em [MANUAL.md](MANUAL.md).
+Versão 0.4.0. O manual inteiro está em [MANUAL.md](MANUAL.md).
 
 ## O que vem aqui
 
@@ -14,6 +14,9 @@ Versão 0.3.0. O manual inteiro está em [MANUAL.md](MANUAL.md).
 | Conectar a Meta no Claude e subir campanha pausada | [guias/conectar-a-meta.md](guias/conectar-a-meta.md) | `/trafego-meta:conectar-meta` |
 | A escalação dos agentes e o que cada um faz | [guias/escalacao-dos-agentes.md](guias/escalacao-dos-agentes.md) | `/agencia:ciclo` |
 | O resumo do dia de cada cliente | [guias/resumo-do-dia.md](guias/resumo-do-dia.md) | `/agencia:rotina-diaria` |
+| Conferir se a campanha criada é a que você aprovou | [guias/escalacao-dos-agentes.md](guias/escalacao-dos-agentes.md) | `/trafego-meta:conferir-campanha` |
+| Saber se tem pagamento recusado ou anúncio reprovado | [guias/escalacao-dos-agentes.md](guias/escalacao-dos-agentes.md) | `/trafego-meta:vigiar-conta` |
+| Transformar a mensagem do cliente em tarefa e em resposta pronta | [guias/escalacao-dos-agentes.md](guias/escalacao-dos-agentes.md) | `/agencia:pedido-cliente` e `/agencia:resposta-cliente` |
 
 ## Instalar em 4 passos
 
@@ -52,7 +55,7 @@ Nada vai para a Meta e nada é pago. O negócio de treino é fictício.
 ## O que eles fazem e o que não fazem
 
 - **Fazem quando você pede.** Você digita o pedido, o agente trabalha e devolve o resultado para você conferir.
-- **Não trabalham sozinhos.** Ninguém aqui roda de madrugada, vigia a conta ou responde cliente sem você chamar.
+- **Não trabalham sozinhos.** Ninguém aqui roda de madrugada. O vigia olha a conta quando você pede, e o atendente escreve a resposta para você mandar.
 - **Não ligam campanha.** Tudo nasce pausado. Ativar é um clique seu no Gerenciador de Anúncios.
 - **Não passam do teto.** Você confirma um teto de gasto e uma trava nega o que passar dele.
 - **Não pedem senha.** A Meta conecta pelo login oficial dela. Nenhum token passa pela conversa.

@@ -2,7 +2,7 @@
 
 Pacote gratuito de plugins para gestores de tráfego, donos de negócio e agências. O começo rápido está no [README.md](README.md); este é o manual inteiro. Você instala no seu Claude Code e ele passa a trabalhar com você: entende o seu negócio, faz a pesquisa de mercado a fundo, escreve e revisa os criativos e opera o tráfego na Meta. A decisão de gastar dinheiro fica sempre na sua mão.
 
-Versão 0.3.0. Mudanças em [CHANGELOG.md](CHANGELOG.md).
+Versão 0.4.0. Mudanças em [CHANGELOG.md](CHANGELOG.md).
 
 ## O que é
 
@@ -325,7 +325,9 @@ Todas começam pelo nome do plugin. Digite `/` na caixa do Claude Code para ver 
 | `trafego-meta` | `piloto` | roda a cadeia da ficha até o plano pronto e retoma de onde parou | `/trafego-meta:piloto` |
 | `trafego-meta` | `planejar-campanha` | plano com a estrutura do seu tipo de negócio, verba dentro do teto, nomes no padrão e hash | `/trafego-meta:planejar-campanha` |
 | `trafego-meta` | `aplicar-campanha` | confere o hash e cria tudo pausado na sua conta. Só você digita | `/trafego-meta:aplicar-campanha` |
+| `trafego-meta` | `conferir-campanha` | compara a campanha criada com o plano aprovado, campo por campo, só lendo | `/trafego-meta:conferir-campanha` |
 | `trafego-meta` | `relatorio` | leitura diária ou semanal, custo por venda real com imposto e decisão por anúncio | `/trafego-meta:relatorio` |
+| `trafego-meta` | `vigiar-conta` | olha a conta agora e avisa de pagamento recusado, conta desativada e anúncio reprovado, só lendo | `/trafego-meta:vigiar-conta` |
 | `trafego-meta` | `parar-tudo` | pausa de uma vez tudo o que a fábrica criou, com confirmação. Só você digita | `/trafego-meta:parar-tudo` |
 | `trafego-meta` | `gerenciador` | curso do Gerenciador de Anúncios em 6 aulas para quem nunca criou campanha, e o passo a passo de cada gesto seu (ativar, limite de gastos, regra, CSV). Só explica, não mexe na conta | `/trafego-meta:gerenciador` |
 | `agencia` | `carteira` | mostra os clientes, o cliente ativo e o que falta em cada um, sem mudar nada | `/agencia:carteira` |
@@ -333,8 +335,10 @@ Todas começam pelo nome do plugin. Digite `/` na caixa do Claude Code para ver 
 | `agencia` | `ciclo` | fila de todos os clientes e avanço de cada um, parando em cada decisão sua | `/agencia:ciclo` |
 | `agencia` | `proposta` | proposta comercial com escopo, preço de referência e a conta da operação, sem prometer resultado | `/agencia:proposta` |
 | `agencia` | `rotina-diaria` | leitura da manhã de todos os clientes, só de leitura, com o que precisa da sua decisão | `/agencia:rotina-diaria` |
+| `agencia` | `pedido-cliente` | transforma a mensagem do cliente que você cola em tarefa, com quem faz e o próximo comando | `/agencia:pedido-cliente` |
+| `agencia` | `resposta-cliente` | escreve o rascunho da resposta ao cliente com o número do último relatório; não envia nada | `/agencia:resposta-cliente` |
 
-Agentes (assistentes que as skills chamam para o trabalho pesado): `negocio:pesquisador-mercado`, `negocio:estrategista`, `criativos:diretor-criativo`, `criativos:copywriter`, `criativos:revisor-compliance`, `trafego-meta:media-buyer`, `trafego-meta:analista` e `agencia:orquestrador`. Detalhe de cada um no README do plugin.
+Agentes (assistentes que as skills chamam para o trabalho pesado): `negocio:pesquisador-mercado`, `negocio:estrategista`, `criativos:diretor-criativo`, `criativos:copywriter`, `criativos:revisor-compliance`, `trafego-meta:media-buyer`, `trafego-meta:conferente`, `trafego-meta:analista`, `trafego-meta:vigia`, `agencia:recepcionista`, `agencia:atendente` e `agencia:orquestrador`. São doze. Detalhe de cada um no README do plugin.
 
 ## Segurança
 
@@ -367,7 +371,7 @@ O que as travas não cobrem: se você desligar os hooks (`disableAllHooks`, `--s
 
 **Meu negócio é de imóveis, vagas de emprego ou crédito. Muda alguma coisa?** O plano se adapta sozinho pelo nicho da sua ficha: a campanha sai com a categoria especial da Meta (moradia, emprego ou produtos financeiros) e o público segue as regras dela, sem escolher idade ou gênero. A revisão de criativo também cobra o que o nicho pede, como o CRECI no anúncio de imóvel.
 
-**Preciso do Paperclip para ter os agentes separados?** Não, na série 0.x. Cada papel já é um agente separado dentro do Claude Code, com as próprias tools e o próprio modelo: pesquisador, estrategista, diretor criativo, copywriter, revisor de compliance, media buyer, analista e orquestrador. As travas de dinheiro são hooks do Claude Code e funcionam com ou sem Paperclip. O Paperclip pede um servidor rodando, Node 24 e banco Postgres, o que pesa para quem nunca abriu o terminal. Ele pode valer a pena para uma agência maior que quer organograma de agentes, orçamento por agente e painel de tarefas; fica como avaliação para depois da 1.0.
+**Preciso do Paperclip para ter os agentes separados?** Não, na série 0.x. Cada papel já é um agente separado dentro do Claude Code, com as próprias tools e o próprio modelo: pesquisador, estrategista, diretor criativo, copywriter, revisor de compliance, media buyer, conferente, analista, vigia, recepcionista, atendente e orquestrador. As travas de dinheiro são hooks do Claude Code e funcionam com ou sem Paperclip. O Paperclip pede um servidor rodando, Node 24 e banco Postgres, o que pesa para quem nunca abriu o terminal. Ele pode valer a pena para uma agência maior que quer organograma de agentes, orçamento por agente e painel de tarefas; fica como avaliação para depois da 1.0.
 
 **Quanto custa usar?** Os plugins são gratuitos. O uso do Claude sai da sua assinatura do Claude (Pro ou Max) ou da sua conta da API. Higgsfield e Apify são pagos à parte e só rodam com cotação e o seu "sim". A verba dos anúncios é paga à Meta, como sempre.
 
@@ -401,7 +405,7 @@ Se o problema for uma trava que deixou passar algo que devia bloquear (ativar, p
 ## Licença e versão
 
 - **Uso gratuito, sem revenda.** O arquivo [LICENSE](LICENSE) traz o texto inteiro. Cada `plugin.json` declara `"license": "LicenseRef-Uso-Gratuito-Sem-Revenda"`.
-- **Uma versão para tudo.** Os quatro plugins, o catálogo e o formato dos arquivos de `fabrica/` estão em 0.3.0. Os quatro sobem juntos e levam sempre o mesmo número. Assim, `claude plugin list` mostra o mesmo número nos quatro e você sabe que estão alinhados.
+- **Uma versão para tudo.** Os quatro plugins, o catálogo e o formato dos arquivos de `fabrica/` estão em 0.4.0. Os quatro sobem juntos e levam sempre o mesmo número. Assim, `claude plugin list` mostra o mesmo número nos quatro e você sabe que estão alinhados.
 - O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md).
 
 Os manuais de cada plugin ficam em `plugins/<plugin>/README.md`.

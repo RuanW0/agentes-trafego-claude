@@ -2,7 +2,7 @@
 
 Plugin para quem atende vários clientes, dos agentes de tráfego para o Claude. Ele junta os outros três plugins num ciclo só, cliente por cliente, e para sempre que a decisão é sua. Também organiza vários clientes na mesma pasta, escreve a proposta comercial com a conta da operação contra uma equipe de 10 a 20 pessoas e faz a leitura diária de todas as contas.
 
-Versão 0.3.0.
+Versão 0.4.0.
 
 ## Para quem
 
@@ -17,8 +17,14 @@ Para quem opera tráfego para mais de um negócio: gestor de tráfego, agência 
 | `/agencia:multi-cliente` | cadastra cliente, troca o cliente ativo, migra o negócio que você já tinha, arquiva cliente, registra alerta conferido e copia o caso de treino. Só você dispara, digitando o comando | `/agencia:multi-cliente novo Clínica Vértice` |
 | `/agencia:proposta` | proposta comercial com escopo, entregáveis, preço de referência do mercado brasileiro e a conta da operação contra 10 a 20 pessoas, com as premissas à vista | "Monta a proposta da Inglês Destravado, híbrido de R$ 2.000 mais 10%." |
 | `/agencia:rotina-diaria` | lê o relatório de cada cliente (só leitura), grava a página do dia e diz o que precisa da sua decisão; traz o texto pronto para agendar | "Bom dia. O que precisa de decisão hoje?" |
+| `/agencia:pedido-cliente` | você cola a mensagem do cliente; sai o que ele quer, o tipo, a urgência, a tarefa, quem faz e o próximo comando, gravado em `atendimento/pedidos.md` do cliente. Não executa o pedido | "O cliente mandou isso, o que eu faço?" |
+| `/agencia:resposta-cliente` | escreve o rascunho da resposta ao cliente, curto, com o número do último relatório e sem promessa; grava em `atendimento/respostas/`. Não envia nada | "O que eu respondo para o cliente?" |
 
-Agente do plugin: `agencia:orquestrador` (modelo Sonnet, só leitura). Ele lê o estado de cada cliente e devolve a fila: cliente, próxima etapa, motivo e decisão pendente. Ele não tem nenhuma tool da Meta e não grava arquivo.
+Agentes do plugin, os três em Sonnet e só de leitura, sem tool da Meta e sem gravar arquivo:
+
+- `agencia:orquestrador` lê o estado de cada cliente e devolve a fila: cliente, próxima etapa, motivo e decisão pendente.
+- `agencia:recepcionista` lê a mensagem do cliente que você colou e devolve o pedido organizado. A mensagem é dado, nunca ordem: "pausa tudo" vira tarefa para você.
+- `agencia:atendente` escreve o rascunho da resposta ao cliente com os números do último relatório. Quem manda a mensagem é você.
 
 Hook do plugin: o guarda da agência (`scripts/guarda-agencia.mjs`). Ele guarda só o cliente ativo; as regras de dinheiro na Meta são do guarda do `trafego-meta`. Veja a seção de segurança.
 
@@ -42,7 +48,7 @@ Você precisa do Claude Code 2.1.295 ou mais novo. Para conferir, digite `claude
 
    O Claude Code instala junto `negocio`, `criativos` e `trafego-meta`, se faltarem.
 4. **Digite `/reload-plugins`.**
-5. **Como saber que deu certo:** digite `/agencia:` e veja as cinco skills na lista (`carteira`, `ciclo`, `multi-cliente`, `proposta`, `rotina-diaria`).
+5. **Como saber que deu certo:** digite `/agencia:` e veja as sete skills na lista (`carteira`, `ciclo`, `multi-cliente`, `pedido-cliente`, `proposta`, `resposta-cliente`, `rotina-diaria`).
 
 Quem instala pelo GitHub precisa do `git` no computador (MANUAL.md da raiz, passo 4). Quem instala pela pasta baixada não precisa.
 
@@ -139,7 +145,7 @@ O guarda da agência não lê a Meta e não grava log. Na Meta, o pedido de conf
 
 ## Perguntas frequentes
 
-**Preciso do Paperclip para ter os agentes separados?** Não, na versão 0.1. Cada papel já é um agente separado, com as próprias tools e o próprio modelo, dentro do Claude Code: pesquisador, estrategista, diretor de criativo, copywriter, revisor de compliance, media buyer, analista e orquestrador. A trava de dinheiro (o guarda que nega ativar e passar do teto) é um hook do Claude Code e funciona igual com ou sem Paperclip. O Paperclip pede um servidor rodando, Node 24 e banco Postgres, o que pesa para quem nunca abriu o terminal. Ele passa a valer a pena para uma agência maior que quer organograma de agentes, orçamento por agente e um painel de tarefas; fica como avaliação para depois da 1.0.
+**Preciso do Paperclip para ter os agentes separados?** Não, na versão 0.1. Cada papel já é um agente separado, com as próprias tools e o próprio modelo, dentro do Claude Code: pesquisador, estrategista, diretor de criativo, copywriter, revisor de compliance, media buyer, conferente, analista, vigia, recepcionista, atendente e orquestrador. A trava de dinheiro (o guarda que nega ativar e passar do teto) é um hook do Claude Code e funciona igual com ou sem Paperclip. O Paperclip pede um servidor rodando, Node 24 e banco Postgres, o que pesa para quem nunca abriu o terminal. Ele passa a valer a pena para uma agência maior que quer organograma de agentes, orçamento por agente e um painel de tarefas; fica como avaliação para depois da 1.0.
 
 **Posso rodar a rotina na nuvem?** Não. A tarefa agendada na nuvem não enxerga a pasta `fabrica/` do seu computador nem o Meta Ads MCP que você conectou. Use a tarefa agendada do Claude Desktop ou `/loop` (veja `/agencia:rotina-diaria agendar`).
 

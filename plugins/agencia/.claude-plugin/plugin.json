@@ -1,8 +1,8 @@
 {
   "name": "agencia",
   "displayName": "Fábrica: agência",
-  "version": "0.3.0",
-  "description": "Ciclo completo da fábrica com pontos de decisão humanos, operação de vários clientes, proposta comercial e rotina diária de leitura. Precisa dos plugins negocio, criativos e trafego-meta.",
+  "version": "0.4.0",
+  "description": "Ciclo completo da fábrica com pontos de decisão humanos, operação de vários clientes, proposta comercial, rotina diária de leitura, pedido do cliente transformado em tarefa e rascunho de resposta ao cliente. Precisa dos plugins negocio, criativos e trafego-meta.",
   "author": {
     "name": "RuanW0"
   },

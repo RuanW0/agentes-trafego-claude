@@ -1,8 +1,8 @@
 {
   "name": "trafego-meta",
   "displayName": "Fábrica: tráfego na Meta",
-  "version": "0.3.0",
-  "description": "Conecta o Meta Ads MCP oficial, audita a conta, gera plano de campanha com hash, cria tudo pausado, lê relatórios e pausa tudo por prefixo. Traz o piloto automático, que vai da ficha do negócio até o plano pronto, e um guarda que bloqueia ativação, mudança de orçamento e orçamento acima do teto e pede o seu Yes em cada criação. Precisa dos plugins negocio e criativos.",
+  "version": "0.4.0",
+  "description": "Conecta o Meta Ads MCP oficial, audita a conta, gera plano de campanha com hash, cria tudo pausado, confere a campanha criada contra o plano, lê relatórios, olha a conta atrás de pagamento recusado e anúncio reprovado e pausa tudo por prefixo. Traz o piloto automático, que vai da ficha do negócio até o plano pronto, e um guarda que bloqueia ativação, mudança de orçamento e orçamento acima do teto e pede o seu Yes em cada criação. Precisa dos plugins negocio e criativos.",
   "author": {
     "name": "RuanW0"
   },

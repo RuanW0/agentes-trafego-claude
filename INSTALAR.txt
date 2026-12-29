@@ -1,4 +1,4 @@
-Agentes de tráfego para o Claude, versão 0.3.0
+Agentes de tráfego para o Claude, versão 0.4.0
 
 Esta pasta é o pacote. Não trabalhe dentro dela: crie a pasta do seu projeto em outro lugar.
 

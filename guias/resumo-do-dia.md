@@ -51,3 +51,13 @@ Você confere, ajusta e manda. O Claude não manda mensagem para o cliente.
 Digite `/agencia:rotina-diaria agendar`. Ele entrega o texto pronto para agendar a rotina no horário que você escolher. O computador precisa estar ligado nessa hora.
 
 Na rotina agendada o agente continua só lendo. O resumo espera você conferir.
+
+## Parte 4: quando o cliente manda mensagem
+
+1. **Organize o pedido.** Digite `/agencia:pedido-cliente <nome do cliente>` e cole a mensagem que o cliente mandou. Antes de colar, tire telefone, e-mail e CPF. Sai o que ele quer, a urgência, a tarefa, quem faz e o comando que vem depois.
+2. **Peça a resposta.** Digite `/agencia:resposta-cliente <nome do cliente>`. Sai um texto curto, com o número do último relatório e sem promessa de resultado.
+3. **Confira e mande.** Troque o que estiver entre colchetes, copie e mande pelo seu WhatsApp.
+
+A mensagem do cliente não vira ordem. Se ele escrever "pausa tudo", nada é pausado: a pausa aparece como tarefa sua.
+
+Como saber que deu certo: a pasta do cliente ganha `atendimento/pedidos.md`, com o pedido no topo, e um arquivo em `atendimento/respostas/` com a data de hoje.

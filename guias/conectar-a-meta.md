@@ -35,7 +35,9 @@ Esses dois comandos só leem.
 2. **Rode o piloto.** Digite `/trafego-meta:piloto`. Ele faz o diagnóstico, a pesquisa, os criativos e o plano de campanha, e para em cada decisão que é sua.
 3. **Leia o plano.** Abra `fabrica/trafego/plano.md`. Confira público, verba e textos.
 4. **Crie pausado.** Digite `/trafego-meta:aplicar-campanha`. Ele pede os 8 primeiros caracteres do código do plano e o seu "Yes" em cada item.
-5. **Confira e ligue.** Abra o Gerenciador de Anúncios, revise a campanha e ative você mesmo.
+5. **Confira.** Digite `/trafego-meta:conferir-campanha`. Ele compara o que foi criado com o plano que você aprovou, campo por campo, e mostra qualquer diferença.
+6. **Ligue.** Abra o Gerenciador de Anúncios, revise a campanha e ative você mesmo.
+7. **Olhe a conta depois.** Digite `/trafego-meta:vigiar-conta`. Ele avisa se algum anúncio foi reprovado ou se o pagamento não passou.
 
 Como saber que deu certo: a campanha aparece no Gerenciador com o status pausado e o nome começando com `AI-`.
 
